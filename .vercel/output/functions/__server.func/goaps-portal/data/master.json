@@ -1,0 +1,5845 @@
+{
+  "paperList": [
+    [
+      "AE",
+      "Aerospace Engineering (AE)"
+    ],
+    [
+      "AG",
+      "Agricultural Engineering (AG)"
+    ],
+    [
+      "AR",
+      "Architecture and Planning (AR)"
+    ],
+    [
+      "BM",
+      "Biomedical Engineering (BM)"
+    ],
+    [
+      "BT",
+      "Biotechnology (BT)"
+    ],
+    [
+      "CE",
+      "Civil Engineering (CE)"
+    ],
+    [
+      "CH",
+      "Chemical Engineering (CH)"
+    ],
+    [
+      "CS",
+      "Computer Science and Information Technology (CS)"
+    ],
+    [
+      "CY",
+      "Chemistry (CY)"
+    ],
+    [
+      "DA",
+      "Data Science and Artificial Intelligence (DA)"
+    ],
+    [
+      "EC",
+      "Electronics and Communication Engineering (EC)"
+    ],
+    [
+      "EE",
+      "Electrical Engineering (EE)"
+    ],
+    [
+      "ES",
+      "Environmental Science and Engineering (ES)"
+    ],
+    [
+      "EY",
+      "Ecology and Evolution (EY)"
+    ],
+    [
+      "GE",
+      "Geomatics Engineering (GE)"
+    ],
+    [
+      "GG",
+      "Geology and Geophysics (GG)"
+    ],
+    [
+      "IN",
+      "Instrumentation Engineering (IN)"
+    ],
+    [
+      "MA",
+      "Mathematics (MA)"
+    ],
+    [
+      "ME",
+      "Mechanical Engineering (ME)"
+    ],
+    [
+      "MN",
+      "Mining Engineering (MN)"
+    ],
+    [
+      "MT",
+      "Metallurgical Engineering (MT)"
+    ],
+    [
+      "NM",
+      "Naval Architecture and Marine Engineering (NM)"
+    ],
+    [
+      "PE",
+      "Petroleum Engineering (PE)"
+    ],
+    [
+      "PH",
+      "Physics (PH)"
+    ],
+    [
+      "PI",
+      "Production and Industrial Engineering (PI)"
+    ],
+    [
+      "ST",
+      "Statistics (ST)"
+    ],
+    [
+      "TF",
+      "Textile Engineering and Fibre Science (TF)"
+    ],
+    [
+      "XE",
+      "Engineering Sciences (XE)"
+    ],
+    [
+      "XH",
+      "Humanities and Social Sciences (XH)"
+    ],
+    [
+      "XL",
+      "Life Sciences (XL)"
+    ]
+  ],
+  "subPaperList": {
+    "GG": [
+      [
+        "B1",
+        "Geology (B1)"
+      ],
+      [
+        "B2",
+        "Geophysics (B2)"
+      ]
+    ],
+    "XH": [
+      [
+        "C1",
+        "Economics (C1)"
+      ],
+      [
+        "C2",
+        "English (C2)"
+      ],
+      [
+        "C3",
+        "Linguistics (C3)"
+      ],
+      [
+        "C4",
+        "Philosophy (C4)"
+      ],
+      [
+        "C5",
+        "Psychology (C5)"
+      ],
+      [
+        "C6",
+        "Sociology (C6)"
+      ]
+    ]
+  },
+  "paperComboList": {
+    "BM": [
+      [
+        "BT",
+        "Biotechnology (BT)"
+      ],
+      [
+        "IN",
+        "Instrumentation Engineering (IN)"
+      ]
+    ],
+    "BT": [
+      [
+        "BM",
+        "Biomedical Engineering (BM)"
+      ],
+      [
+        "XL",
+        "Life Sciences (XL)"
+      ]
+    ],
+    "MA": [
+      [
+        "CS",
+        "Computer Science and Information Technology (CS)"
+      ],
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "PH",
+        "Physics (PH)"
+      ],
+      [
+        "ST",
+        "Statistics (ST)"
+      ]
+    ],
+    "ME": [
+      [
+        "AE",
+        "Aerospace Engineering (AE)"
+      ],
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "IN",
+        "Instrumentation Engineering (IN)"
+      ],
+      [
+        "NM",
+        "Naval Architecture and Marine Engineering (NM)"
+      ],
+      [
+        "PI",
+        "Production and Industrial Engineering (PI)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "EC": [
+      [
+        "CS",
+        "Computer Science and Information Technology (CS)"
+      ],
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "EE",
+        "Electrical Engineering (EE)"
+      ],
+      [
+        "IN",
+        "Instrumentation Engineering (IN)"
+      ],
+      [
+        "PH",
+        "Physics (PH)"
+      ]
+    ],
+    "GE": [
+      [
+        "AR",
+        "Architecture and Planning (AR)"
+      ],
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ],
+      [
+        "CS",
+        "Computer Science and Information Technology (CS)"
+      ],
+      [
+        "ES",
+        "Environmental Science and Engineering (ES)"
+      ],
+      [
+        "GG",
+        "Geology and Geophysics (GG)"
+      ]
+    ],
+    "EE": [
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "EC",
+        "Electronics and Communication Engineering (EC)"
+      ],
+      [
+        "IN",
+        "Instrumentation Engineering (IN)"
+      ],
+      [
+        "PH",
+        "Physics (PH)"
+      ]
+    ],
+    "GG": [
+      [
+        "GE",
+        "Geomatics Engineering (GE)"
+      ]
+    ],
+    "ST": [
+      [
+        "CS",
+        "Computer Science and Information Technology (CS)"
+      ],
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "MA",
+        "Mathematics (MA)"
+      ],
+      [
+        "XH",
+        "Humanities and Social Sciences (XH)"
+      ]
+    ],
+    "CE": [
+      [
+        "AE",
+        "Aerospace Engineering (AE)"
+      ],
+      [
+        "AG",
+        "Agricultural Engineering (AG)"
+      ],
+      [
+        "AR",
+        "Architecture and Planning (AR)"
+      ],
+      [
+        "ES",
+        "Environmental Science and Engineering (ES)"
+      ],
+      [
+        "GE",
+        "Geomatics Engineering (GE)"
+      ],
+      [
+        "NM",
+        "Naval Architecture and Marine Engineering (NM)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "AE": [
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ],
+      [
+        "ME",
+        "Mechanical Engineering (ME)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "CH": [
+      [
+        "ES",
+        "Environmental Science and Engineering (ES)"
+      ],
+      [
+        "PE",
+        "Petroleum Engineering (PE)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "IN": [
+      [
+        "BM",
+        "Biomedical Engineering (BM)"
+      ],
+      [
+        "EC",
+        "Electronics and Communication Engineering (EC)"
+      ],
+      [
+        "EE",
+        "Electrical Engineering (EE)"
+      ],
+      [
+        "ME",
+        "Mechanical Engineering (ME)"
+      ]
+    ],
+    "AG": [
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ]
+    ],
+    "MT": [
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "XE": [
+      [
+        "AE",
+        "Aerospace Engineering (AE)"
+      ],
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ],
+      [
+        "CH",
+        "Chemical Engineering (CH)"
+      ],
+      [
+        "CY",
+        "Chemistry (CY)"
+      ],
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "ME",
+        "Mechanical Engineering (ME)"
+      ],
+      [
+        "MT",
+        "Metallurgical Engineering (MT)"
+      ],
+      [
+        "PH",
+        "Physics (PH)"
+      ],
+      [
+        "PI",
+        "Production and Industrial Engineering (PI)"
+      ]
+    ],
+    "ES": [
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ],
+      [
+        "CH",
+        "Chemical Engineering (CH)"
+      ],
+      [
+        "GE",
+        "Geomatics Engineering (GE)"
+      ]
+    ],
+    "CS": [
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "EC",
+        "Electronics and Communication Engineering (EC)"
+      ],
+      [
+        "GE",
+        "Geomatics Engineering (GE)"
+      ],
+      [
+        "MA",
+        "Mathematics (MA)"
+      ],
+      [
+        "PH",
+        "Physics (PH)"
+      ],
+      [
+        "ST",
+        "Statistics (ST)"
+      ]
+    ],
+    "XH": [
+      [
+        "ST",
+        "Statistics (ST)"
+      ]
+    ],
+    "AR": [
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ],
+      [
+        "GE",
+        "Geomatics Engineering (GE)"
+      ]
+    ],
+    "EY": [
+      [
+        "XL",
+        "Life Sciences (XL)"
+      ]
+    ],
+    "XL": [
+      [
+        "BT",
+        "Biotechnology (BT)"
+      ],
+      [
+        "CY",
+        "Chemistry (CY)"
+      ],
+      [
+        "EY",
+        "Ecology and Evolution (EY)"
+      ]
+    ],
+    "PE": [
+      [
+        "CH",
+        "Chemical Engineering (CH)"
+      ]
+    ],
+    "CY": [
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ],
+      [
+        "XL",
+        "Life Sciences (XL)"
+      ]
+    ],
+    "PH": [
+      [
+        "CS",
+        "Computer Science and Information Technology (CS)"
+      ],
+      [
+        "DA",
+        "Data Science and Artificial Intelligence (DA)"
+      ],
+      [
+        "EC",
+        "Electronics and Communication Engineering (EC)"
+      ],
+      [
+        "EE",
+        "Electrical Engineering (EE)"
+      ],
+      [
+        "MA",
+        "Mathematics (MA)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "PI": [
+      [
+        "ME",
+        "Mechanical Engineering (ME)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "DA": [
+      [
+        "CS",
+        "Computer Science and Information Technology (CS)"
+      ],
+      [
+        "EC",
+        "Electronics and Communication Engineering (EC)"
+      ],
+      [
+        "EE",
+        "Electrical Engineering (EE)"
+      ],
+      [
+        "MA",
+        "Mathematics (MA)"
+      ],
+      [
+        "ME",
+        "Mechanical Engineering (ME)"
+      ],
+      [
+        "PH",
+        "Physics (PH)"
+      ],
+      [
+        "ST",
+        "Statistics (ST)"
+      ],
+      [
+        "XE",
+        "Engineering Sciences (XE)"
+      ]
+    ],
+    "NM": [
+      [
+        "CE",
+        "Civil Engineering (CE)"
+      ],
+      [
+        "ME",
+        "Mechanical Engineering (ME)"
+      ]
+    ]
+  },
+  "examCitiesList": [
+    [
+      "1",
+      "Adilabad (TS)"
+    ],
+    [
+      "2",
+      "Agartala (TR)"
+    ],
+    [
+      "3",
+      "Agra (UP)"
+    ],
+    [
+      "4",
+      "Ahmedabad (GJ)"
+    ],
+    [
+      "5",
+      "Ahmednagar (MH)"
+    ],
+    [
+      "6",
+      "Aizawl (MZ)"
+    ],
+    [
+      "7",
+      "Ajmer (RJ)"
+    ],
+    [
+      "8",
+      "Akola (MH)"
+    ],
+    [
+      "9",
+      "Alappuzha (KL)"
+    ],
+    [
+      "10",
+      "Aligarh (UP)"
+    ],
+    [
+      "11",
+      "Aluva-Ernakulam (KL)"
+    ],
+    [
+      "12",
+      "Alwar (RJ)"
+    ],
+    [
+      "13",
+      "Ambala (HR)"
+    ],
+    [
+      "14",
+      "Amravati (MH)"
+    ],
+    [
+      "15",
+      "Amritsar (PB)"
+    ],
+    [
+      "16",
+      "Anand (GJ)"
+    ],
+    [
+      "17",
+      "Ananthapuramu (AP)"
+    ],
+    [
+      "18",
+      "Angamaly (KL)"
+    ],
+    [
+      "19",
+      "Asansol-Durgapur (WB)"
+    ],
+    [
+      "20",
+      "Attingal (KL)"
+    ],
+    [
+      "21",
+      "Aurangabad (MH)"
+    ],
+    [
+      "22",
+      "Baddi (HP)"
+    ],
+    [
+      "23",
+      "Bagalkot (KA)"
+    ],
+    [
+      "24",
+      "Balasore (OR)"
+    ],
+    [
+      "25",
+      "Ballari (KA)"
+    ],
+    [
+      "26",
+      "Bankura (WB)"
+    ],
+    [
+      "27",
+      "Baramati (MH)"
+    ],
+    [
+      "28",
+      "Bareilly (UP)"
+    ],
+    [
+      "29",
+      "Bathinda (PB)"
+    ],
+    [
+      "30",
+      "Belagavi (KA)"
+    ],
+    [
+      "31",
+      "Bengaluru North (KA)"
+    ],
+    [
+      "32",
+      "Bengaluru South (KA)"
+    ],
+    [
+      "33",
+      "Berhampur-Murshidabad (WB)"
+    ],
+    [
+      "34",
+      "Bhagalpur (BR)"
+    ],
+    [
+      "35",
+      "Bhavnagar (GJ)"
+    ],
+    [
+      "36",
+      "Bhilai (CH)"
+    ],
+    [
+      "37",
+      "Bhilwara (RJ)"
+    ],
+    [
+      "38",
+      "Bhopal (MP)"
+    ],
+    [
+      "39",
+      "Bhubaneswar (OR)"
+    ],
+    [
+      "40",
+      "Bhuj (GJ)"
+    ],
+    [
+      "41",
+      "Bidar (KA)"
+    ],
+    [
+      "42",
+      "Bikaner (RJ)"
+    ],
+    [
+      "43",
+      "Bilaspur (CH)"
+    ],
+    [
+      "44",
+      "Bilaspur (HP)"
+    ],
+    [
+      "45",
+      "Bokaro Steel City (JH)"
+    ],
+    [
+      "46",
+      "Brahmapur (OR)"
+    ],
+    [
+      "47",
+      "Burdwan (WB)"
+    ],
+    [
+      "48",
+      "Chandrapur (MH)"
+    ],
+    [
+      "49",
+      "Chengannur (KL)"
+    ],
+    [
+      "50",
+      "Chennai South (TN)"
+    ],
+    [
+      "51",
+      "Chennai West (TN)"
+    ],
+    [
+      "52",
+      "Chikkamagaluru (KA)"
+    ],
+    [
+      "53",
+      "Chikkballapur (KA)"
+    ],
+    [
+      "54",
+      "Chirala (AP)"
+    ],
+    [
+      "55",
+      "Chittoor (AP)"
+    ],
+    [
+      "56",
+      "Coimbatore (TN)"
+    ],
+    [
+      "57",
+      "Cuddalore (TN)"
+    ],
+    [
+      "58",
+      "Cuttack (OR)"
+    ],
+    [
+      "59",
+      "Dausa (RJ)"
+    ],
+    [
+      "60",
+      "Davanagere (KA)"
+    ],
+    [
+      "61",
+      "Dehradun (UK)"
+    ],
+    [
+      "62",
+      "Dhanbad (JH)"
+    ],
+    [
+      "63",
+      "Dhenkanal (OR)"
+    ],
+    [
+      "64",
+      "Dhule (MH)"
+    ],
+    [
+      "65",
+      "Dibrugarh (AS)"
+    ],
+    [
+      "66",
+      "Dimapur-Kohima (NL)"
+    ],
+    [
+      "67",
+      "Dindigul (TN)"
+    ],
+    [
+      "68",
+      "Eluru (AP)"
+    ],
+    [
+      "69",
+      "Erode (TN)"
+    ],
+    [
+      "70",
+      "Faridabad (HR)"
+    ],
+    [
+      "71",
+      "Gandhinagar (GJ)"
+    ],
+    [
+      "72",
+      "Gangtok (SK)"
+    ],
+    [
+      "73",
+      "Ghaziabad (UP)"
+    ],
+    [
+      "74",
+      "Goa (GA)"
+    ],
+    [
+      "75",
+      "Gorakhpur (UP)"
+    ],
+    [
+      "76",
+      "Greater NOIDA (UP)"
+    ],
+    [
+      "77",
+      "Guntur (AP)"
+    ],
+    [
+      "78",
+      "Gurugram (HR)"
+    ],
+    [
+      "79",
+      "Guwahati (AS)"
+    ],
+    [
+      "80",
+      "Gwalior (MP)"
+    ],
+    [
+      "81",
+      "Haldwani (UK)"
+    ],
+    [
+      "82",
+      "Hamirpur (HP)"
+    ],
+    [
+      "83",
+      "Hanumangarh (RJ)"
+    ],
+    [
+      "84",
+      "Hassan (KA)"
+    ],
+    [
+      "85",
+      "Hazaribag (JH)"
+    ],
+    [
+      "86",
+      "Hisar (HR)"
+    ],
+    [
+      "87",
+      "Hooghly (WB)"
+    ],
+    [
+      "88",
+      "Howrah (WB)"
+    ],
+    [
+      "89",
+      "Hubballi / Dharwad (KA)"
+    ],
+    [
+      "90",
+      "Hyderabad (TS)"
+    ],
+    [
+      "91",
+      "Imphal (MN)"
+    ],
+    [
+      "92",
+      "Indore (MP)"
+    ],
+    [
+      "93",
+      "Itanagar (AR)"
+    ],
+    [
+      "94",
+      "Jabalpur (MP)"
+    ],
+    [
+      "95",
+      "Jaipur (RJ)"
+    ],
+    [
+      "96",
+      "Jalandhar (PB)"
+    ],
+    [
+      "97",
+      "Jalgaon (MH)"
+    ],
+    [
+      "98",
+      "Jammu-Samba (JK)"
+    ],
+    [
+      "99",
+      "Jamnagar (GJ)"
+    ],
+    [
+      "100",
+      "Jamshedpur (JH)"
+    ],
+    [
+      "101",
+      "Jhansi (UP)"
+    ],
+    [
+      "102",
+      "Jodhpur (RJ)"
+    ],
+    [
+      "103",
+      "Jorhat (AS)"
+    ],
+    [
+      "104",
+      "Kadapa (AP)"
+    ],
+    [
+      "105",
+      "Kakatpur (Puri) (OR)"
+    ],
+    [
+      "106",
+      "Kakinada-Surampalem (AP)"
+    ],
+    [
+      "107",
+      "Kalaburagi (KA)"
+    ],
+    [
+      "108",
+      "Kalyani (WB)"
+    ],
+    [
+      "109",
+      "Kangra (HP)"
+    ],
+    [
+      "110",
+      "Kanjirapally (KL)"
+    ],
+    [
+      "111",
+      "Kannur (KL)"
+    ],
+    [
+      "112",
+      "Kanpur (UP)"
+    ],
+    [
+      "113",
+      "Kanyakumari-Nagercoil (TN)"
+    ],
+    [
+      "114",
+      "Karimnagar (TS)"
+    ],
+    [
+      "115",
+      "Kasaragod (KL)"
+    ],
+    [
+      "116",
+      "Khammam (TS)"
+    ],
+    [
+      "117",
+      "Kharagpur-Midnapur (WB)"
+    ],
+    [
+      "118",
+      "Kodad (TS)"
+    ],
+    [
+      "119",
+      "Kolaghat (WB)"
+    ],
+    [
+      "120",
+      "Kolar (KA)"
+    ],
+    [
+      "121",
+      "Kolhapur (MH)"
+    ],
+    [
+      "122",
+      "Kolkata (WB)"
+    ],
+    [
+      "123",
+      "Kollam (KL)"
+    ],
+    [
+      "124",
+      "Kota (RJ)"
+    ],
+    [
+      "125",
+      "Kothagudem (TS)"
+    ],
+    [
+      "126",
+      "Kothamangalam (KL)"
+    ],
+    [
+      "127",
+      "Kottayam (KL)"
+    ],
+    [
+      "128",
+      "Kozhikode (KL)"
+    ],
+    [
+      "129",
+      "Krishnagiri (TN)"
+    ],
+    [
+      "130",
+      "Kurnool (AP)"
+    ],
+    [
+      "131",
+      "Kurukshetra (HR)"
+    ],
+    [
+      "132",
+      "Latur (MH)"
+    ],
+    [
+      "133",
+      "Leh (LA)"
+    ],
+    [
+      "134",
+      "Lucknow (UP)"
+    ],
+    [
+      "135",
+      "Ludhiana (PB)"
+    ],
+    [
+      "136",
+      "Madurai (TN)"
+    ],
+    [
+      "137",
+      "Malappuram (KL)"
+    ],
+    [
+      "138",
+      "Mandi (HP)"
+    ],
+    [
+      "139",
+      "Mandya (KA)"
+    ],
+    [
+      "140",
+      "Mangaluru (KA)"
+    ],
+    [
+      "141",
+      "Manipal-Udupi (KA)"
+    ],
+    [
+      "142",
+      "Mathura (UP)"
+    ],
+    [
+      "143",
+      "Medak (TS)"
+    ],
+    [
+      "144",
+      "Meerut (UP)"
+    ],
+    [
+      "145",
+      "Mehsana (GJ)"
+    ],
+    [
+      "146",
+      "Mohali-Chandigarh (PB)"
+    ],
+    [
+      "147",
+      "Moradabad (UP)"
+    ],
+    [
+      "148",
+      "Mumbai (MH)"
+    ],
+    [
+      "149",
+      "Muvattupuzha (KL)"
+    ],
+    [
+      "150",
+      "Muzaffarnagar (UP)"
+    ],
+    [
+      "151",
+      "Muzaffarpur (BR)"
+    ],
+    [
+      "152",
+      "Mysuru (KA)"
+    ],
+    [
+      "153",
+      "Nagpur (MH)"
+    ],
+    [
+      "154",
+      "Nalgonda (TS)"
+    ],
+    [
+      "155",
+      "Namakkal (TN)"
+    ],
+    [
+      "156",
+      "Nanded (MH)"
+    ],
+    [
+      "157",
+      "Nandyala (AP)"
+    ],
+    [
+      "158",
+      "Nashik (MH)"
+    ],
+    [
+      "159",
+      "Navi Mumbai-Thane (MH)"
+    ],
+    [
+      "160",
+      "Nellore (AP)"
+    ],
+    [
+      "161",
+      "New Delhi (DL)"
+    ],
+    [
+      "162",
+      "Nizamabad (TS)"
+    ],
+    [
+      "163",
+      "NOIDA (UP)"
+    ],
+    [
+      "164",
+      "Ongole (AP)"
+    ],
+    [
+      "165",
+      "Palakkad (KL)"
+    ],
+    [
+      "166",
+      "Palampur (HP)"
+    ],
+    [
+      "167",
+      "Panvel-Raigad (MH)"
+    ],
+    [
+      "168",
+      "Pathanamthitta (KL)"
+    ],
+    [
+      "169",
+      "Pathankot (PB)"
+    ],
+    [
+      "170",
+      "Patiala (PB)"
+    ],
+    [
+      "171",
+      "Patna (BR)"
+    ],
+    [
+      "172",
+      "Payyanur (KL)"
+    ],
+    [
+      "173",
+      "Pollachi (TN)"
+    ],
+    [
+      "174",
+      "Port Blair (AN)"
+    ],
+    [
+      "175",
+      "Prayagraj (UP)"
+    ],
+    [
+      "176",
+      "Puducherry (PY)"
+    ],
+    [
+      "177",
+      "Pune (MH)"
+    ],
+    [
+      "178",
+      "Purnea (BR)"
+    ],
+    [
+      "179",
+      "Puttur (KA)"
+    ],
+    [
+      "180",
+      "Raipur (CH)"
+    ],
+    [
+      "181",
+      "Rajamahendravaram (Rajahmundry) (AP)"
+    ],
+    [
+      "182",
+      "Rajkot (GJ)"
+    ],
+    [
+      "183",
+      "Ramanathapuram (TN)"
+    ],
+    [
+      "184",
+      "Ranchi (JH)"
+    ],
+    [
+      "185",
+      "Ratnagiri (MH)"
+    ],
+    [
+      "186",
+      "Roorkee (UK)"
+    ],
+    [
+      "187",
+      "Rourkela (OR)"
+    ],
+    [
+      "188",
+      "Sagar (MP)"
+    ],
+    [
+      "189",
+      "Saharanpur (UP)"
+    ],
+    [
+      "190",
+      "Salem (TN)"
+    ],
+    [
+      "191",
+      "Sambalpur (OR)"
+    ],
+    [
+      "192",
+      "Sangamner-Loni-Shirdi (MH)"
+    ],
+    [
+      "193",
+      "Sangli (MH)"
+    ],
+    [
+      "194",
+      "Satara (MH)"
+    ],
+    [
+      "195",
+      "Satna (MP)"
+    ],
+    [
+      "196",
+      "Shillong (ML)"
+    ],
+    [
+      "197",
+      "Shimla-Solan (HP)"
+    ],
+    [
+      "198",
+      "Shivamogga (KA)"
+    ],
+    [
+      "199",
+      "Sikar (RJ)"
+    ],
+    [
+      "200",
+      "Silchar (AS)"
+    ],
+    [
+      "201",
+      "Siliguri (WB)"
+    ],
+    [
+      "202",
+      "Solapur (MH)"
+    ],
+    [
+      "203",
+      "Srikakulam (AP)"
+    ],
+    [
+      "204",
+      "Srinagar (JK)"
+    ],
+    [
+      "205",
+      "Surat (GJ)"
+    ],
+    [
+      "206",
+      "Suri (Birbhum) (WB)"
+    ],
+    [
+      "207",
+      "Suryapet (TS)"
+    ],
+    [
+      "208",
+      "Tadepalligudem (AP)"
+    ],
+    [
+      "209",
+      "Tezpur (AS)"
+    ],
+    [
+      "210",
+      "Thanjavur (TN)"
+    ],
+    [
+      "211",
+      "Theni (TN)"
+    ],
+    [
+      "212",
+      "Thiruvananthapuram (KL)"
+    ],
+    [
+      "213",
+      "Thoothukudi (TN)"
+    ],
+    [
+      "214",
+      "Thrissur (KL)"
+    ],
+    [
+      "215",
+      "Tiruchirapalli (TN)"
+    ],
+    [
+      "216",
+      "Tirunelveli (TN)"
+    ],
+    [
+      "217",
+      "Tirupati (AP)"
+    ],
+    [
+      "218",
+      "Tumakuru (KA)"
+    ],
+    [
+      "219",
+      "Udaipur (RJ)"
+    ],
+    [
+      "220",
+      "Ujjain (MP)"
+    ],
+    [
+      "221",
+      "Una (HP)"
+    ],
+    [
+      "222",
+      "Vadodara (GJ)"
+    ],
+    [
+      "223",
+      "Vapi (GJ)"
+    ],
+    [
+      "224",
+      "Varanasi (UP)"
+    ],
+    [
+      "225",
+      "Vasai-Palghar (MH)"
+    ],
+    [
+      "226",
+      "Vatakara (KL)"
+    ],
+    [
+      "227",
+      "Vellore (TN)"
+    ],
+    [
+      "228",
+      "Vijayawada (AP)"
+    ],
+    [
+      "229",
+      "Virudhunagar (TN)"
+    ],
+    [
+      "230",
+      "Visakhapatnam (AP)"
+    ],
+    [
+      "231",
+      "Vizianagaram (AP)"
+    ],
+    [
+      "232",
+      "Warangal (TS)"
+    ],
+    [
+      "233",
+      "Wardha (MH)"
+    ],
+    [
+      "234",
+      "Wayanad (KL)"
+    ],
+    [
+      "235",
+      "Yavatmal (MH)"
+    ]
+  ],
+  "paperwiseNoOfQue": {
+    "BT": 65,
+    "MA": 65,
+    "ME": 65,
+    "EC": 65,
+    "GE": 84,
+    "EE": 65,
+    "GG": 65,
+    "MN": 65,
+    "ST": 65,
+    "CE": 65,
+    "AE": 65,
+    "CH": 65,
+    "IN": 65,
+    "AG": 65,
+    "MT": 65,
+    "XE": 175,
+    "ES": 65,
+    "CS": 65,
+    "XH": 65,
+    "AR": 81,
+    "TF": 65,
+    "EY": 65,
+    "XL": 122,
+    "PE": 65,
+    "CY": 65,
+    "PH": 65,
+    "PI": 65,
+    "DA": 65,
+    "BM": 65,
+    "NM": 65
+  },
+  "paperNewCombinationNoLateFee": [
+    "MT-DA",
+    "BT-CS",
+    "XH-DA",
+    "CH-XE",
+    "XH-CY",
+    "XL-PH",
+    "CH-XL",
+    "IN-DA",
+    "CH-CY",
+    "BT-DA",
+    "EY-ES",
+    "AE-GE",
+    "CE-DA",
+    "ME-CS",
+    "CS-BT",
+    "DA-XH",
+    "ES-BT",
+    "XL-CH",
+    "BM-EE",
+    "GG-MN",
+    "XE-CS",
+    "DA-IN",
+    "XE-TF",
+    "DA-MT",
+    "EE-XL",
+    "XE-PE",
+    "AR-XE",
+    "DA-EC",
+    "CH-DA",
+    "GE-XE",
+    "GG-AR",
+    "EY-MA",
+    "XE-GG",
+    "CE-EE",
+    "CS-XE",
+    "MT-PI",
+    "AG-XE",
+    "BT-ES",
+    "ES-EY",
+    "PE-XE",
+    "CS-ME",
+    "EE-CE",
+    "GE-DA",
+    "AR-GG",
+    "CY-CH",
+    "XE-GE",
+    "BT-EY",
+    "DA-BM",
+    "CS-EE",
+    "EE-CS",
+    "XE-BM",
+    "NM-XE",
+    "MA-EY",
+    "TF-CE",
+    "PH-XL",
+    "XL-EE",
+    "EC-DA",
+    "XE-NM",
+    "EC-XL",
+    "TF-XE",
+    "DA-CH",
+    "XE-AR",
+    "BM-XE",
+    "MN-GE",
+    "XL-EC",
+    "CE-TF",
+    "CY-DA",
+    "MN-GG",
+    "DA-CE",
+    "DA-GE",
+    "PI-MT",
+    "GG-XE",
+    "EE-BM",
+    "GE-MN",
+    "BM-DA",
+    "GE-AE",
+    "CY-XH",
+    "DA-BT",
+    "EY-BT",
+    "XE-AG"
+  ],
+  "countryCodeList": [
+    [
+      "AF",
+      "Afghanistan"
+    ],
+    [
+      "AX",
+      "Aland Islands"
+    ],
+    [
+      "AL",
+      "Albania"
+    ],
+    [
+      "DZ",
+      "Algeria"
+    ],
+    [
+      "AS",
+      "AmericanSamoa"
+    ],
+    [
+      "AD",
+      "Andorra"
+    ],
+    [
+      "AO",
+      "Angola"
+    ],
+    [
+      "AI",
+      "Anguilla"
+    ],
+    [
+      "AQ",
+      "Antarctica"
+    ],
+    [
+      "AG",
+      "Antigua and Barbuda"
+    ],
+    [
+      "AR",
+      "Argentina"
+    ],
+    [
+      "AM",
+      "Armenia"
+    ],
+    [
+      "AW",
+      "Aruba"
+    ],
+    [
+      "AU",
+      "Australia"
+    ],
+    [
+      "AT",
+      "Austria"
+    ],
+    [
+      "AZ",
+      "Azerbaijan"
+    ],
+    [
+      "BS",
+      "Bahamas"
+    ],
+    [
+      "BH",
+      "Bahrain"
+    ],
+    [
+      "BD",
+      "Bangladesh"
+    ],
+    [
+      "BB",
+      "Barbados"
+    ],
+    [
+      "BY",
+      "Belarus"
+    ],
+    [
+      "BE",
+      "Belgium"
+    ],
+    [
+      "BZ",
+      "Belize"
+    ],
+    [
+      "BJ",
+      "Benin"
+    ],
+    [
+      "BM",
+      "Bermuda"
+    ],
+    [
+      "BT",
+      "Bhutan"
+    ],
+    [
+      "BO",
+      "Bolivia"
+    ],
+    [
+      "BA",
+      "Bosnia and Herzegovina"
+    ],
+    [
+      "BW",
+      "Botswana"
+    ],
+    [
+      "BR",
+      "Brazil"
+    ],
+    [
+      "IO",
+      "British Indian Ocean Territory"
+    ],
+    [
+      "BN",
+      "Brunei Darussalam"
+    ],
+    [
+      "BG",
+      "Bulgaria"
+    ],
+    [
+      "BF",
+      "Burkina Faso"
+    ],
+    [
+      "BI",
+      "Burundi"
+    ],
+    [
+      "KH",
+      "Cambodia"
+    ],
+    [
+      "CM",
+      "Cameroon"
+    ],
+    [
+      "CA",
+      "Canada"
+    ],
+    [
+      "CV",
+      "Cape Verde"
+    ],
+    [
+      "KY",
+      "Cayman Islands"
+    ],
+    [
+      "CF",
+      "Central African Republic"
+    ],
+    [
+      "TD",
+      "Chad"
+    ],
+    [
+      "CL",
+      "Chile"
+    ],
+    [
+      "CN",
+      "China"
+    ],
+    [
+      "CX",
+      "Christmas Island"
+    ],
+    [
+      "CC",
+      "Cocos Islands"
+    ],
+    [
+      "CO",
+      "Colombia"
+    ],
+    [
+      "KM",
+      "Comoros"
+    ],
+    [
+      "CG",
+      "Congo"
+    ],
+    [
+      "CD",
+      "Congo"
+    ],
+    [
+      "CK",
+      "Cook Islands"
+    ],
+    [
+      "CR",
+      "Costa Rica"
+    ],
+    [
+      "CI",
+      "Cote dIvoire"
+    ],
+    [
+      "HR",
+      "Croatia"
+    ],
+    [
+      "CU",
+      "Cuba"
+    ],
+    [
+      "CY",
+      "Cyprus"
+    ],
+    [
+      "CZ",
+      "Czech Republic"
+    ],
+    [
+      "DK",
+      "Denmark"
+    ],
+    [
+      "DJ",
+      "Djibouti"
+    ],
+    [
+      "DM",
+      "Dominica"
+    ],
+    [
+      "DO",
+      "Dominican Republic"
+    ],
+    [
+      "EC",
+      "Ecuador"
+    ],
+    [
+      "EG",
+      "Egypt"
+    ],
+    [
+      "SV",
+      "El Salvador"
+    ],
+    [
+      "GQ",
+      "Equatorial Guinea"
+    ],
+    [
+      "ER",
+      "Eritrea"
+    ],
+    [
+      "EE",
+      "Estonia"
+    ],
+    [
+      "ET",
+      "Ethiopia"
+    ],
+    [
+      "FK",
+      "Falkland Islands (Malvinas)"
+    ],
+    [
+      "FO",
+      "Faroe Islands"
+    ],
+    [
+      "FJ",
+      "Fiji"
+    ],
+    [
+      "FI",
+      "Finland"
+    ],
+    [
+      "FR",
+      "France"
+    ],
+    [
+      "GF",
+      "French Guiana"
+    ],
+    [
+      "PF",
+      "French Polynesia"
+    ],
+    [
+      "GA",
+      "Gabon"
+    ],
+    [
+      "GM",
+      "Gambia"
+    ],
+    [
+      "GE",
+      "Georgia"
+    ],
+    [
+      "DE",
+      "Germany"
+    ],
+    [
+      "GH",
+      "Ghana"
+    ],
+    [
+      "GI",
+      "Gibraltar"
+    ],
+    [
+      "GR",
+      "Greece"
+    ],
+    [
+      "GL",
+      "Greenland"
+    ],
+    [
+      "GD",
+      "Grenada"
+    ],
+    [
+      "GP",
+      "Guadeloupe"
+    ],
+    [
+      "GU",
+      "Guam"
+    ],
+    [
+      "GT",
+      "Guatemala"
+    ],
+    [
+      "GG",
+      "Guernsey"
+    ],
+    [
+      "GN",
+      "Guinea"
+    ],
+    [
+      "GW",
+      "Guinea-Bissau"
+    ],
+    [
+      "GY",
+      "Guyana"
+    ],
+    [
+      "HT",
+      "Haiti"
+    ],
+    [
+      "VA",
+      "Holy See (Vatican City State)"
+    ],
+    [
+      "HN",
+      "Honduras"
+    ],
+    [
+      "HK",
+      "Hong Kong"
+    ],
+    [
+      "HU",
+      "Hungary"
+    ],
+    [
+      "IS",
+      "Iceland"
+    ],
+    [
+      "ID",
+      "Indonesia"
+    ],
+    [
+      "IR",
+      "Iran"
+    ],
+    [
+      "IQ",
+      "Iraq"
+    ],
+    [
+      "IE",
+      "Ireland"
+    ],
+    [
+      "IM",
+      "Isle of Man"
+    ],
+    [
+      "IL",
+      "Israel"
+    ],
+    [
+      "IT",
+      "Italy"
+    ],
+    [
+      "JM",
+      "Jamaica"
+    ],
+    [
+      "JP",
+      "Japan"
+    ],
+    [
+      "JE",
+      "Jersey"
+    ],
+    [
+      "JO",
+      "Jordan"
+    ],
+    [
+      "KZ",
+      "Kazakhstan"
+    ],
+    [
+      "KE",
+      "Kenya"
+    ],
+    [
+      "KI",
+      "Kiribati"
+    ],
+    [
+      "KP",
+      "Korea"
+    ],
+    [
+      "KR",
+      "Korea"
+    ],
+    [
+      "KW",
+      "Kuwait"
+    ],
+    [
+      "KG",
+      "Kyrgyzstan"
+    ],
+    [
+      "LA",
+      "Laos"
+    ],
+    [
+      "LV",
+      "Latvia"
+    ],
+    [
+      "LB",
+      "Lebanon"
+    ],
+    [
+      "LS",
+      "Lesotho"
+    ],
+    [
+      "LR",
+      "Liberia"
+    ],
+    [
+      "LY",
+      "Libyan Arab Jamahiriya"
+    ],
+    [
+      "LI",
+      "Liechtenstein"
+    ],
+    [
+      "LT",
+      "Lithuania"
+    ],
+    [
+      "LU",
+      "Luxembourg"
+    ],
+    [
+      "MO",
+      "Macao"
+    ],
+    [
+      "MK",
+      "Macedonia"
+    ],
+    [
+      "MG",
+      "Madagascar"
+    ],
+    [
+      "MW",
+      "Malawi"
+    ],
+    [
+      "MY",
+      "Malaysia"
+    ],
+    [
+      "MV",
+      "Maldives"
+    ],
+    [
+      "ML",
+      "Mali"
+    ],
+    [
+      "MT",
+      "Malta"
+    ],
+    [
+      "MH",
+      "Marshall Islands"
+    ],
+    [
+      "MQ",
+      "Martinique"
+    ],
+    [
+      "MR",
+      "Mauritania"
+    ],
+    [
+      "MU",
+      "Mauritius"
+    ],
+    [
+      "YT",
+      "Mayotte"
+    ],
+    [
+      "MX",
+      "Mexico"
+    ],
+    [
+      "FM",
+      "Micronesia"
+    ],
+    [
+      "MD",
+      "Moldova"
+    ],
+    [
+      "MC",
+      "Monaco"
+    ],
+    [
+      "MN",
+      "Mongolia"
+    ],
+    [
+      "ME",
+      "Montenegro"
+    ],
+    [
+      "MS",
+      "Montserrat"
+    ],
+    [
+      "MA",
+      "Morocco"
+    ],
+    [
+      "MZ",
+      "Mozambique"
+    ],
+    [
+      "MM",
+      "Myanmar"
+    ],
+    [
+      "NA",
+      "Namibia"
+    ],
+    [
+      "NR",
+      "Nauru"
+    ],
+    [
+      "NP",
+      "Nepal"
+    ],
+    [
+      "NL",
+      "Netherlands"
+    ],
+    [
+      "AN",
+      "Netherlands Antilles"
+    ],
+    [
+      "NC",
+      "New Caledonia"
+    ],
+    [
+      "NZ",
+      "New Zealand"
+    ],
+    [
+      "NI",
+      "Nicaragua"
+    ],
+    [
+      "NE",
+      "Niger"
+    ],
+    [
+      "NG",
+      "Nigeria"
+    ],
+    [
+      "NU",
+      "Niue"
+    ],
+    [
+      "NF",
+      "Norfolk Island"
+    ],
+    [
+      "MP",
+      "Northern Mariana Islands"
+    ],
+    [
+      "NO",
+      "Norway"
+    ],
+    [
+      "OM",
+      "Oman"
+    ],
+    [
+      "PK",
+      "Pakistan"
+    ],
+    [
+      "PW",
+      "Palau"
+    ],
+    [
+      "PS",
+      "Palestinian Territory"
+    ],
+    [
+      "PA",
+      "Panama"
+    ],
+    [
+      "PG",
+      "Papua New Guinea"
+    ],
+    [
+      "PY",
+      "Paraguay"
+    ],
+    [
+      "PE",
+      "Peru"
+    ],
+    [
+      "PH",
+      "Philippines"
+    ],
+    [
+      "PN",
+      "Pitcairn"
+    ],
+    [
+      "PL",
+      "Poland"
+    ],
+    [
+      "PT",
+      "Portugal"
+    ],
+    [
+      "PR",
+      "Puerto Rico"
+    ],
+    [
+      "QA",
+      "Qatar"
+    ],
+    [
+      "RE",
+      "Reunion"
+    ],
+    [
+      "RO",
+      "Romania"
+    ],
+    [
+      "RU",
+      "Russia"
+    ],
+    [
+      "RW",
+      "Rwanda"
+    ],
+    [
+      "BL",
+      "Saint Barthelemy"
+    ],
+    [
+      "SH",
+      "Saint Helena"
+    ],
+    [
+      "KN",
+      "Saint Kitts and Nevis"
+    ],
+    [
+      "LC",
+      "Saint Lucia"
+    ],
+    [
+      "MF",
+      "Saint Martin"
+    ],
+    [
+      "PM",
+      "Saint Pierre and Miquelon"
+    ],
+    [
+      "VC",
+      "Saint Vincent and the Grenadines"
+    ],
+    [
+      "WS",
+      "Samoa"
+    ],
+    [
+      "SM",
+      "San Marino"
+    ],
+    [
+      "ST",
+      "Sao Tome and Principe"
+    ],
+    [
+      "SA",
+      "Saudi Arabia"
+    ],
+    [
+      "SN",
+      "Senegal"
+    ],
+    [
+      "RS",
+      "Serbia"
+    ],
+    [
+      "SC",
+      "Seychelles"
+    ],
+    [
+      "SL",
+      "Sierra Leone"
+    ],
+    [
+      "SG",
+      "Singapore"
+    ],
+    [
+      "SK",
+      "Slovakia"
+    ],
+    [
+      "SI",
+      "Slovenia"
+    ],
+    [
+      "SB",
+      "Solomon Islands"
+    ],
+    [
+      "SO",
+      "Somalia"
+    ],
+    [
+      "ZA",
+      "South Africa"
+    ],
+    [
+      "GS",
+      "South Georgia and the South Sandwich Islands"
+    ],
+    [
+      "SS",
+      "South Sudan"
+    ],
+    [
+      "ES",
+      "Spain"
+    ],
+    [
+      "LK",
+      "Sri Lanka"
+    ],
+    [
+      "SD",
+      "Sudan"
+    ],
+    [
+      "SR",
+      "Suriname"
+    ],
+    [
+      "SJ",
+      "Svalbard and Jan Mayen"
+    ],
+    [
+      "SZ",
+      "Swaziland"
+    ],
+    [
+      "SE",
+      "Sweden"
+    ],
+    [
+      "CH",
+      "Switzerland"
+    ],
+    [
+      "SY",
+      "Syrian Arab Republic"
+    ],
+    [
+      "TW",
+      "Taiwan"
+    ],
+    [
+      "TJ",
+      "Tajikistan"
+    ],
+    [
+      "TZ",
+      "Tanzania"
+    ],
+    [
+      "TH",
+      "Thailand"
+    ],
+    [
+      "TL",
+      "Timor-Leste"
+    ],
+    [
+      "TG",
+      "Togo"
+    ],
+    [
+      "TK",
+      "Tokelau"
+    ],
+    [
+      "TO",
+      "Tonga"
+    ],
+    [
+      "TT",
+      "Trinidad and Tobago"
+    ],
+    [
+      "TN",
+      "Tunisia"
+    ],
+    [
+      "TR",
+      "Turkey"
+    ],
+    [
+      "TM",
+      "Turkmenistan"
+    ],
+    [
+      "TC",
+      "Turks and Caicos Islands"
+    ],
+    [
+      "TV",
+      "Tuvalu"
+    ],
+    [
+      "UG",
+      "Uganda"
+    ],
+    [
+      "UA",
+      "Ukraine"
+    ],
+    [
+      "AE",
+      "United Arab Emirates"
+    ],
+    [
+      "GB",
+      "United Kingdom"
+    ],
+    [
+      "US",
+      "United States"
+    ],
+    [
+      "UY",
+      "Uruguay"
+    ],
+    [
+      "UZ",
+      "Uzbekistan"
+    ],
+    [
+      "VU",
+      "Vanuatu"
+    ],
+    [
+      "VE",
+      "Venezuela"
+    ],
+    [
+      "VN",
+      "Vietnam"
+    ],
+    [
+      "VG",
+      "Virgin Islands"
+    ],
+    [
+      "VI",
+      "Virgin Islands"
+    ],
+    [
+      "WF",
+      "Wallis and Futuna"
+    ],
+    [
+      "YE",
+      "Yemen"
+    ],
+    [
+      "ZM",
+      "Zambia"
+    ],
+    [
+      "ZW",
+      "Zimbabwe"
+    ]
+  ],
+  "countryIdList": [
+    [
+      "1",
+      "India"
+    ],
+    [
+      "2",
+      "Afghanistan"
+    ],
+    [
+      "3",
+      "Aland Islands"
+    ],
+    [
+      "4",
+      "Albania"
+    ],
+    [
+      "5",
+      "Algeria"
+    ],
+    [
+      "6",
+      "AmericanSamoa"
+    ],
+    [
+      "7",
+      "Andorra"
+    ],
+    [
+      "8",
+      "Angola"
+    ],
+    [
+      "9",
+      "Anguilla"
+    ],
+    [
+      "10",
+      "Antarctica"
+    ],
+    [
+      "11",
+      "Antigua and Barbuda"
+    ],
+    [
+      "12",
+      "Argentina"
+    ],
+    [
+      "13",
+      "Armenia"
+    ],
+    [
+      "14",
+      "Aruba"
+    ],
+    [
+      "15",
+      "Australia"
+    ],
+    [
+      "16",
+      "Austria"
+    ],
+    [
+      "17",
+      "Azerbaijan"
+    ],
+    [
+      "18",
+      "Bahamas"
+    ],
+    [
+      "19",
+      "Bahrain"
+    ],
+    [
+      "20",
+      "Bangladesh"
+    ],
+    [
+      "21",
+      "Barbados"
+    ],
+    [
+      "22",
+      "Belarus"
+    ],
+    [
+      "23",
+      "Belgium"
+    ],
+    [
+      "24",
+      "Belize"
+    ],
+    [
+      "25",
+      "Benin"
+    ],
+    [
+      "26",
+      "Bermuda"
+    ],
+    [
+      "27",
+      "Bhutan"
+    ],
+    [
+      "28",
+      "Bolivia"
+    ],
+    [
+      "29",
+      "Bosnia and Herzegovina"
+    ],
+    [
+      "30",
+      "Botswana"
+    ],
+    [
+      "31",
+      "Brazil"
+    ],
+    [
+      "32",
+      "British Indian Ocean Territory"
+    ],
+    [
+      "33",
+      "Brunei Darussalam"
+    ],
+    [
+      "34",
+      "Bulgaria"
+    ],
+    [
+      "35",
+      "Burkina Faso"
+    ],
+    [
+      "36",
+      "Burundi"
+    ],
+    [
+      "37",
+      "Cambodia"
+    ],
+    [
+      "38",
+      "Cameroon"
+    ],
+    [
+      "39",
+      "Canada"
+    ],
+    [
+      "40",
+      "Cape Verde"
+    ],
+    [
+      "41",
+      "Cayman Islands"
+    ],
+    [
+      "42",
+      "Central African Republic"
+    ],
+    [
+      "43",
+      "Chad"
+    ],
+    [
+      "44",
+      "Chile"
+    ],
+    [
+      "45",
+      "China"
+    ],
+    [
+      "46",
+      "Christmas Island"
+    ],
+    [
+      "47",
+      "Cocos Islands"
+    ],
+    [
+      "48",
+      "Colombia"
+    ],
+    [
+      "49",
+      "Comoros"
+    ],
+    [
+      "50",
+      "Congo"
+    ],
+    [
+      "51",
+      "Congo"
+    ],
+    [
+      "52",
+      "Cook Islands"
+    ],
+    [
+      "53",
+      "Costa Rica"
+    ],
+    [
+      "54",
+      "Cote dIvoire"
+    ],
+    [
+      "55",
+      "Croatia"
+    ],
+    [
+      "56",
+      "Cuba"
+    ],
+    [
+      "57",
+      "Cyprus"
+    ],
+    [
+      "58",
+      "Czech Republic"
+    ],
+    [
+      "59",
+      "Denmark"
+    ],
+    [
+      "60",
+      "Djibouti"
+    ],
+    [
+      "61",
+      "Dominica"
+    ],
+    [
+      "62",
+      "Dominican Republic"
+    ],
+    [
+      "63",
+      "Ecuador"
+    ],
+    [
+      "64",
+      "Egypt"
+    ],
+    [
+      "65",
+      "El Salvador"
+    ],
+    [
+      "66",
+      "Equatorial Guinea"
+    ],
+    [
+      "67",
+      "Eritrea"
+    ],
+    [
+      "68",
+      "Estonia"
+    ],
+    [
+      "69",
+      "Ethiopia"
+    ],
+    [
+      "70",
+      "Falkland Islands (Malvinas)"
+    ],
+    [
+      "71",
+      "Faroe Islands"
+    ],
+    [
+      "72",
+      "Fiji"
+    ],
+    [
+      "73",
+      "Finland"
+    ],
+    [
+      "74",
+      "France"
+    ],
+    [
+      "75",
+      "French Guiana"
+    ],
+    [
+      "76",
+      "French Polynesia"
+    ],
+    [
+      "77",
+      "Gabon"
+    ],
+    [
+      "78",
+      "Gambia"
+    ],
+    [
+      "79",
+      "Georgia"
+    ],
+    [
+      "80",
+      "Germany"
+    ],
+    [
+      "81",
+      "Ghana"
+    ],
+    [
+      "82",
+      "Gibraltar"
+    ],
+    [
+      "83",
+      "Greece"
+    ],
+    [
+      "84",
+      "Greenland"
+    ],
+    [
+      "85",
+      "Grenada"
+    ],
+    [
+      "86",
+      "Guadeloupe"
+    ],
+    [
+      "87",
+      "Guam"
+    ],
+    [
+      "88",
+      "Guatemala"
+    ],
+    [
+      "89",
+      "Guernsey"
+    ],
+    [
+      "90",
+      "Guinea"
+    ],
+    [
+      "91",
+      "Guinea-Bissau"
+    ],
+    [
+      "92",
+      "Guyana"
+    ],
+    [
+      "93",
+      "Haiti"
+    ],
+    [
+      "94",
+      "Holy See (Vatican City State)"
+    ],
+    [
+      "95",
+      "Honduras"
+    ],
+    [
+      "96",
+      "Hong Kong"
+    ],
+    [
+      "97",
+      "Hungary"
+    ],
+    [
+      "98",
+      "Iceland"
+    ],
+    [
+      "99",
+      "Indonesia"
+    ],
+    [
+      "100",
+      "Iran"
+    ],
+    [
+      "101",
+      "Iraq"
+    ],
+    [
+      "102",
+      "Ireland"
+    ],
+    [
+      "103",
+      "Isle of Man"
+    ],
+    [
+      "104",
+      "Israel"
+    ],
+    [
+      "105",
+      "Italy"
+    ],
+    [
+      "106",
+      "Jamaica"
+    ],
+    [
+      "107",
+      "Japan"
+    ],
+    [
+      "108",
+      "Jersey"
+    ],
+    [
+      "109",
+      "Jordan"
+    ],
+    [
+      "110",
+      "Kazakhstan"
+    ],
+    [
+      "111",
+      "Kenya"
+    ],
+    [
+      "112",
+      "Kiribati"
+    ],
+    [
+      "113",
+      "Korea"
+    ],
+    [
+      "114",
+      "Korea"
+    ],
+    [
+      "115",
+      "Kuwait"
+    ],
+    [
+      "116",
+      "Kyrgyzstan"
+    ],
+    [
+      "117",
+      "Laos"
+    ],
+    [
+      "118",
+      "Latvia"
+    ],
+    [
+      "119",
+      "Lebanon"
+    ],
+    [
+      "120",
+      "Lesotho"
+    ],
+    [
+      "121",
+      "Liberia"
+    ],
+    [
+      "122",
+      "Libyan Arab Jamahiriya"
+    ],
+    [
+      "123",
+      "Liechtenstein"
+    ],
+    [
+      "124",
+      "Lithuania"
+    ],
+    [
+      "125",
+      "Luxembourg"
+    ],
+    [
+      "126",
+      "Macao"
+    ],
+    [
+      "127",
+      "Macedonia"
+    ],
+    [
+      "128",
+      "Madagascar"
+    ],
+    [
+      "129",
+      "Malawi"
+    ],
+    [
+      "130",
+      "Malaysia"
+    ],
+    [
+      "131",
+      "Maldives"
+    ],
+    [
+      "132",
+      "Mali"
+    ],
+    [
+      "133",
+      "Malta"
+    ],
+    [
+      "134",
+      "Marshall Islands"
+    ],
+    [
+      "135",
+      "Martinique"
+    ],
+    [
+      "136",
+      "Mauritania"
+    ],
+    [
+      "137",
+      "Mauritius"
+    ],
+    [
+      "138",
+      "Mayotte"
+    ],
+    [
+      "139",
+      "Mexico"
+    ],
+    [
+      "140",
+      "Micronesia"
+    ],
+    [
+      "141",
+      "Moldova"
+    ],
+    [
+      "142",
+      "Monaco"
+    ],
+    [
+      "143",
+      "Mongolia"
+    ],
+    [
+      "144",
+      "Montenegro"
+    ],
+    [
+      "145",
+      "Montserrat"
+    ],
+    [
+      "146",
+      "Morocco"
+    ],
+    [
+      "147",
+      "Mozambique"
+    ],
+    [
+      "148",
+      "Myanmar"
+    ],
+    [
+      "149",
+      "Namibia"
+    ],
+    [
+      "150",
+      "Nauru"
+    ],
+    [
+      "151",
+      "Nepal"
+    ],
+    [
+      "152",
+      "Netherlands"
+    ],
+    [
+      "153",
+      "Netherlands Antilles"
+    ],
+    [
+      "154",
+      "New Caledonia"
+    ],
+    [
+      "155",
+      "New Zealand"
+    ],
+    [
+      "156",
+      "Nicaragua"
+    ],
+    [
+      "157",
+      "Niger"
+    ],
+    [
+      "158",
+      "Nigeria"
+    ],
+    [
+      "159",
+      "Niue"
+    ],
+    [
+      "160",
+      "Norfolk Island"
+    ],
+    [
+      "161",
+      "Northern Mariana Islands"
+    ],
+    [
+      "162",
+      "Norway"
+    ],
+    [
+      "163",
+      "Oman"
+    ],
+    [
+      "164",
+      "Pakistan"
+    ],
+    [
+      "165",
+      "Palau"
+    ],
+    [
+      "166",
+      "Palestinian Territory"
+    ],
+    [
+      "167",
+      "Panama"
+    ],
+    [
+      "168",
+      "Papua New Guinea"
+    ],
+    [
+      "169",
+      "Paraguay"
+    ],
+    [
+      "170",
+      "Peru"
+    ],
+    [
+      "171",
+      "Philippines"
+    ],
+    [
+      "172",
+      "Pitcairn"
+    ],
+    [
+      "173",
+      "Poland"
+    ],
+    [
+      "174",
+      "Portugal"
+    ],
+    [
+      "175",
+      "Puerto Rico"
+    ],
+    [
+      "176",
+      "Qatar"
+    ],
+    [
+      "177",
+      "Reunion"
+    ],
+    [
+      "178",
+      "Romania"
+    ],
+    [
+      "179",
+      "Russia"
+    ],
+    [
+      "180",
+      "Rwanda"
+    ],
+    [
+      "181",
+      "Saint Barthelemy"
+    ],
+    [
+      "182",
+      "Saint Helena"
+    ],
+    [
+      "183",
+      "Saint Kitts and Nevis"
+    ],
+    [
+      "184",
+      "Saint Lucia"
+    ],
+    [
+      "185",
+      "Saint Martin"
+    ],
+    [
+      "186",
+      "Saint Pierre and Miquelon"
+    ],
+    [
+      "187",
+      "Saint Vincent and the Grenadines"
+    ],
+    [
+      "188",
+      "Samoa"
+    ],
+    [
+      "189",
+      "San Marino"
+    ],
+    [
+      "190",
+      "Sao Tome and Principe"
+    ],
+    [
+      "191",
+      "Saudi Arabia"
+    ],
+    [
+      "192",
+      "Senegal"
+    ],
+    [
+      "193",
+      "Serbia"
+    ],
+    [
+      "194",
+      "Seychelles"
+    ],
+    [
+      "195",
+      "Sierra Leone"
+    ],
+    [
+      "196",
+      "Singapore"
+    ],
+    [
+      "197",
+      "Slovakia"
+    ],
+    [
+      "198",
+      "Slovenia"
+    ],
+    [
+      "199",
+      "Solomon Islands"
+    ],
+    [
+      "200",
+      "Somalia"
+    ],
+    [
+      "201",
+      "South Africa"
+    ],
+    [
+      "202",
+      "South Georgia and the South Sandwich Islands"
+    ],
+    [
+      "203",
+      "South Sudan"
+    ],
+    [
+      "204",
+      "Spain"
+    ],
+    [
+      "205",
+      "Sri Lanka"
+    ],
+    [
+      "206",
+      "Sudan"
+    ],
+    [
+      "207",
+      "Suriname"
+    ],
+    [
+      "208",
+      "Svalbard and Jan Mayen"
+    ],
+    [
+      "209",
+      "Swaziland"
+    ],
+    [
+      "210",
+      "Sweden"
+    ],
+    [
+      "211",
+      "Switzerland"
+    ],
+    [
+      "212",
+      "Syrian Arab Republic"
+    ],
+    [
+      "213",
+      "Taiwan"
+    ],
+    [
+      "214",
+      "Tajikistan"
+    ],
+    [
+      "215",
+      "Tanzania"
+    ],
+    [
+      "216",
+      "Thailand"
+    ],
+    [
+      "217",
+      "Timor-Leste"
+    ],
+    [
+      "218",
+      "Togo"
+    ],
+    [
+      "219",
+      "Tokelau"
+    ],
+    [
+      "220",
+      "Tonga"
+    ],
+    [
+      "221",
+      "Trinidad and Tobago"
+    ],
+    [
+      "222",
+      "Tunisia"
+    ],
+    [
+      "223",
+      "Turkey"
+    ],
+    [
+      "224",
+      "Turkmenistan"
+    ],
+    [
+      "225",
+      "Turks and Caicos Islands"
+    ],
+    [
+      "226",
+      "Tuvalu"
+    ],
+    [
+      "227",
+      "Uganda"
+    ],
+    [
+      "228",
+      "Ukraine"
+    ],
+    [
+      "229",
+      "United Arab Emirates"
+    ],
+    [
+      "230",
+      "United Kingdom"
+    ],
+    [
+      "231",
+      "United States"
+    ],
+    [
+      "232",
+      "Uruguay"
+    ],
+    [
+      "233",
+      "Uzbekistan"
+    ],
+    [
+      "234",
+      "Vanuatu"
+    ],
+    [
+      "235",
+      "Venezuela"
+    ],
+    [
+      "236",
+      "Vietnam"
+    ],
+    [
+      "237",
+      "Virgin Islands"
+    ],
+    [
+      "238",
+      "Virgin Islands"
+    ],
+    [
+      "239",
+      "Wallis and Futuna"
+    ],
+    [
+      "240",
+      "Yemen"
+    ],
+    [
+      "241",
+      "Zambia"
+    ],
+    [
+      "242",
+      "Zimbabwe"
+    ]
+  ],
+  "stateList": [
+    [
+      "AN",
+      "Andaman and Nicobar"
+    ],
+    [
+      "AP",
+      "Andhra Pradesh"
+    ],
+    [
+      "AR",
+      "Arunachal Pradesh"
+    ],
+    [
+      "AS",
+      "Assam"
+    ],
+    [
+      "BR",
+      "Bihar"
+    ],
+    [
+      "CG",
+      "Chhattisgarh"
+    ],
+    [
+      "CH",
+      "Chandigarh"
+    ],
+    [
+      "DD",
+      "Daman and Diu"
+    ],
+    [
+      "DH",
+      "Dadra and Nagar Haveli"
+    ],
+    [
+      "DL",
+      "Delhi"
+    ],
+    [
+      "GA",
+      "Goa"
+    ],
+    [
+      "GJ",
+      "Gujarat"
+    ],
+    [
+      "HP",
+      "Himachal Pradesh"
+    ],
+    [
+      "HR",
+      "Haryana"
+    ],
+    [
+      "JH",
+      "Jharkhand"
+    ],
+    [
+      "JK",
+      "Jammu and Kashmir"
+    ],
+    [
+      "KA",
+      "Karnataka"
+    ],
+    [
+      "KL",
+      "Kerala"
+    ],
+    [
+      "LA",
+      "Ladakh"
+    ],
+    [
+      "LD",
+      "Lakshadweep"
+    ],
+    [
+      "MH",
+      "Maharashtra"
+    ],
+    [
+      "ML",
+      "Meghalaya"
+    ],
+    [
+      "MN",
+      "Manipur"
+    ],
+    [
+      "MP",
+      "Madhya Pradesh"
+    ],
+    [
+      "MZ",
+      "Mizoram"
+    ],
+    [
+      "NL",
+      "Nagaland"
+    ],
+    [
+      "OR",
+      "Odisha"
+    ],
+    [
+      "PB",
+      "Punjab"
+    ],
+    [
+      "PY",
+      "Puducherry"
+    ],
+    [
+      "RJ",
+      "Rajasthan"
+    ],
+    [
+      "SK",
+      "Sikkim"
+    ],
+    [
+      "TN",
+      "Tamil Nadu"
+    ],
+    [
+      "TR",
+      "Tripura"
+    ],
+    [
+      "TS",
+      "Telangana"
+    ],
+    [
+      "UK",
+      "Uttarakhand"
+    ],
+    [
+      "UP",
+      "Uttar Pradesh"
+    ],
+    [
+      "WB",
+      "West Bengal"
+    ],
+    [
+      "XX",
+      "Other"
+    ]
+  ],
+  "categoryList": [
+    [
+      "1",
+      "GEN"
+    ],
+    [
+      "5",
+      "GEN-EWS"
+    ],
+    [
+      "2",
+      "OBC-NCL"
+    ],
+    [
+      "3",
+      "SC"
+    ],
+    [
+      "4",
+      "ST"
+    ]
+  ],
+  "disabiltyList": [
+    [
+      "20",
+      "Acid Attack victim"
+    ],
+    [
+      "9",
+      "Autism Spectrum Disorder"
+    ],
+    [
+      "1",
+      "Blindness"
+    ],
+    [
+      "10",
+      "Cerebral Palsy"
+    ],
+    [
+      "12",
+      "Chronic Neurological conditions"
+    ],
+    [
+      "6",
+      "Dwarfism"
+    ],
+    [
+      "4",
+      "Hearing Impairment (deaf and hard of hearing)"
+    ],
+    [
+      "17",
+      "Hemophilia"
+    ],
+    [
+      "7",
+      "Intellectual Disability"
+    ],
+    [
+      "3",
+      "Leprosy Cured persons"
+    ],
+    [
+      "5",
+      "Locomotor Disability"
+    ],
+    [
+      "2",
+      "Low-vision"
+    ],
+    [
+      "8",
+      "Mental Illness"
+    ],
+    [
+      "19",
+      "Multiple Disabilities including deafblindness"
+    ],
+    [
+      "14",
+      "Multiple Sclerosis"
+    ],
+    [
+      "11",
+      "Muscular Dystrophy"
+    ],
+    [
+      "21",
+      "Parkinson's disease"
+    ],
+    [
+      "18",
+      "Sickle Cell disease"
+    ],
+    [
+      "13",
+      "Specific Learning Disabilities"
+    ],
+    [
+      "15",
+      "Speech and Language disability"
+    ],
+    [
+      "16",
+      "Thalassemia"
+    ]
+  ],
+  "pwdCategoryList": [
+    [
+      "A",
+      "PwD category A"
+    ],
+    [
+      "B",
+      "PwD category B"
+    ],
+    [
+      "C",
+      "PwD category C"
+    ]
+  ],
+  "idProofList": [
+    [
+      "5",
+      "Aadhaar ID"
+    ],
+    [
+      "8",
+      "Aadhaar Virtual ID"
+    ],
+    [
+      "1",
+      "Driving Licence"
+    ],
+    [
+      "9",
+      "Govt. Issued ID"
+    ],
+    [
+      "3",
+      "PAN Card"
+    ],
+    [
+      "2",
+      "Passport"
+    ],
+    [
+      "4",
+      "Voter ID"
+    ]
+  ],
+  "parentRelationList": [
+    "Father",
+    "Mother",
+    "Spouse",
+    "Legal Guardian"
+  ],
+  "degreeList": [
+    [
+      "1",
+      "B. E."
+    ],
+    [
+      "10",
+      "B.V.Sc."
+    ],
+    [
+      "11",
+      "M. Sc"
+    ],
+    [
+      "12",
+      "M. A."
+    ],
+    [
+      "13",
+      "M.C.A. or equivalent"
+    ],
+    [
+      "14",
+      "Int. M. E. (Post B. Sc.)"
+    ],
+    [
+      "15",
+      "M. Tech (Post B. Sc.)"
+    ],
+    [
+      "16",
+      "Int. M. E. (After Diploma or 10 + 2)"
+    ],
+    [
+      "17",
+      "Int. M. Tech. (After Diploma or 10 + 2)"
+    ],
+    [
+      "18",
+      "Int. M. Pharm. (After Diploma or 10 + 2)"
+    ],
+    [
+      "19",
+      "M. Tech Dual Degree (After Diploma or 10 + 2)"
+    ],
+    [
+      "2",
+      "B. Tech"
+    ],
+    [
+      "20",
+      "B. Sc."
+    ],
+    [
+      "21",
+      "B. A."
+    ],
+    [
+      "22",
+      "B. Com."
+    ],
+    [
+      "23",
+      "Int. M. Sc."
+    ],
+    [
+      "24",
+      "Int. B. S."
+    ],
+    [
+      "25",
+      "M. S."
+    ],
+    [
+      "26",
+      "Professional Society Examination"
+    ],
+    [
+      "27",
+      "B. Sc. (Agriculture,Horticulture,Forestry)"
+    ],
+    [
+      "29",
+      "Others"
+    ],
+    [
+      "3",
+      "B. Pharma."
+    ],
+    [
+      "4",
+      "B. Arch"
+    ],
+    [
+      "5",
+      "B. Sc. (Research)"
+    ],
+    [
+      "6",
+      "B. S."
+    ],
+    [
+      "7",
+      "Pharma. D"
+    ],
+    [
+      "8",
+      "M.B.B.S."
+    ],
+    [
+      "9",
+      "B.D.S."
+    ]
+  ],
+  "degreeDisciplineList": [
+    [
+      "1",
+      "Aeronautical Engg."
+    ],
+    [
+      "2",
+      "Aerospace Engg."
+    ],
+    [
+      "3",
+      "Agricultural Engg."
+    ],
+    [
+      "4",
+      "Agricultural Science."
+    ],
+    [
+      "5",
+      "Agricultural Technology."
+    ],
+    [
+      "6",
+      "Aircraft Maintenance Engg."
+    ],
+    [
+      "7",
+      "Applied Electronics."
+    ],
+    [
+      "8",
+      "Applied Mathematics."
+    ],
+    [
+      "9",
+      "Applied Mechanics."
+    ],
+    [
+      "10",
+      "Applied Physics."
+    ],
+    [
+      "11",
+      "Architecture / Architectural Engg."
+    ],
+    [
+      "12",
+      "Architecture & Interior Design / Decoration."
+    ],
+    [
+      "13",
+      "Artificial Intelligence."
+    ],
+    [
+      "14",
+      "Automation & Robotics."
+    ],
+    [
+      "15",
+      "Automobile Engg."
+    ],
+    [
+      "16",
+      "Automobile Maintenance Engg."
+    ],
+    [
+      "17",
+      "Biochemical Engg."
+    ],
+    [
+      "18",
+      "Biochemistry."
+    ],
+    [
+      "19",
+      "Biomedical Engg."
+    ],
+    [
+      "20",
+      "Biomedical Instrumentation."
+    ],
+    [
+      "21",
+      "Bio-Sciences."
+    ],
+    [
+      "22",
+      "Biotechnology."
+    ],
+    [
+      "23",
+      "BTech in Internet of Things."
+    ],
+    [
+      "24",
+      "Cement & Ceramic Technology."
+    ],
+    [
+      "25",
+      "Ceramic Engg. & Technology"
+    ],
+    [
+      "26",
+      "Ceramic & Glass Technology."
+    ],
+    [
+      "27",
+      "Chemical Engg."
+    ],
+    [
+      "28",
+      "Chemical Technology."
+    ],
+    [
+      "29",
+      "Chemistry."
+    ],
+    [
+      "30",
+      "Civil & Construction Engg."
+    ],
+    [
+      "31",
+      "Civil Engg."
+    ],
+    [
+      "32",
+      "Civil & Environmental Engg."
+    ],
+    [
+      "33",
+      "Civil & Structural Engg."
+    ],
+    [
+      "34",
+      "Civil & Water Resource Management."
+    ],
+    [
+      "35",
+      "Communication Engg."
+    ],
+    [
+      "36",
+      "Computer Applications."
+    ],
+    [
+      "37",
+      "Computer Engg."
+    ],
+    [
+      "38",
+      "Computer Science & Engg."
+    ],
+    [
+      "39",
+      "Computer Science & Information Technology."
+    ],
+    [
+      "40",
+      "Computer Science & Technology."
+    ],
+    [
+      "41",
+      "Construction Engg. & Management"
+    ],
+    [
+      "42",
+      "Control and Instrumentation."
+    ],
+    [
+      "43",
+      "Dairy Engg. / Technology"
+    ],
+    [
+      "44",
+      "Data Science."
+    ],
+    [
+      "45",
+      "Earth Sciences."
+    ],
+    [
+      "46",
+      "Economics."
+    ],
+    [
+      "47",
+      "Electrical & Electronics Engg."
+    ],
+    [
+      "48",
+      "Electrical Engg."
+    ],
+    [
+      "49",
+      "Electrical & Instrumentation Engg."
+    ],
+    [
+      "50",
+      "Electrical Insturmentation & Control Engg."
+    ],
+    [
+      "51",
+      "Electrical & Mechanical Engg."
+    ],
+    [
+      "52",
+      "Electrical & Power Engineering."
+    ],
+    [
+      "53",
+      "Electro-Chemical Engg."
+    ],
+    [
+      "54",
+      "Electronics."
+    ],
+    [
+      "55",
+      "Electronics & Biomedical Engg."
+    ],
+    [
+      "56",
+      "Electronics & Communication."
+    ],
+    [
+      "57",
+      "Electronics Communication & Instrumentation."
+    ],
+    [
+      "58",
+      "Electronics & Computer Engg."
+    ],
+    [
+      "59",
+      "Electronics & Computer Science."
+    ],
+    [
+      "60",
+      "Electronics Engg."
+    ],
+    [
+      "61",
+      "Electronics & Power."
+    ],
+    [
+      "62",
+      "Electronics & Telecommunication."
+    ],
+    [
+      "63",
+      "Energy Engg."
+    ],
+    [
+      "64",
+      "Energy & Environmental Engg."
+    ],
+    [
+      "65",
+      "Engineering Physics."
+    ],
+    [
+      "66",
+      "English."
+    ],
+    [
+      "67",
+      "Environmental Engg."
+    ],
+    [
+      "68",
+      "Environmental Planning."
+    ],
+    [
+      "69",
+      "Environmental Science."
+    ],
+    [
+      "70",
+      "Environmental Science & Technology."
+    ],
+    [
+      "71",
+      "Environment & Pollution Control."
+    ],
+    [
+      "72",
+      "Fashion Technology / Fashion & Appareral Technology."
+    ],
+    [
+      "73",
+      "Fibres & Textiles Processing Technology."
+    ],
+    [
+      "74",
+      "Fire Engg. / Technology & Safety"
+    ],
+    [
+      "75",
+      "Food Engg. & Technology"
+    ],
+    [
+      "76",
+      "Food Processing Engg. / Processing & Preservation Engg."
+    ],
+    [
+      "77",
+      "Geo Informatics."
+    ],
+    [
+      "78",
+      "Geology / Geophysics."
+    ],
+    [
+      "79",
+      "Industrial Biotechnology."
+    ],
+    [
+      "80",
+      "Industrial Chemistry."
+    ],
+    [
+      "81",
+      "Industrial Engg."
+    ],
+    [
+      "82",
+      "Industrial Management."
+    ],
+    [
+      "83",
+      "Industrial Metallurgy."
+    ],
+    [
+      "84",
+      "Information and Communication Technology."
+    ],
+    [
+      "85",
+      "Information Engineering."
+    ],
+    [
+      "86",
+      "Information Science."
+    ],
+    [
+      "87",
+      "Information Technology."
+    ],
+    [
+      "88",
+      "Instrumentation Engg. / Technology"
+    ],
+    [
+      "89",
+      "Instrumentation & Process Control."
+    ],
+    [
+      "90",
+      "Instrumentation & Process Control / Engineering."
+    ],
+    [
+      "91",
+      "Leather / Foot Wear Technology."
+    ],
+    [
+      "92",
+      "Life Sciences (Botany)."
+    ],
+    [
+      "93",
+      "Life Sciences (Zoology)."
+    ],
+    [
+      "94",
+      "Life Science / Veterinary / Animal Science."
+    ],
+    [
+      "95",
+      "Linguistics."
+    ],
+    [
+      "96",
+      "Machine Engg."
+    ],
+    [
+      "97",
+      "Man-Made Fibre / Textile Technology."
+    ],
+    [
+      "98",
+      "Manufacturing Engg."
+    ],
+    [
+      "99",
+      "Manufacturing Science & Engg."
+    ],
+    [
+      "100",
+      "Manufacturing Technology."
+    ],
+    [
+      "101",
+      "Marine Engg. / Technology"
+    ],
+    [
+      "102",
+      "Material Science and Engg. / Technology"
+    ],
+    [
+      "103",
+      "Materials Science."
+    ],
+    [
+      "104",
+      "Mathematics."
+    ],
+    [
+      "105",
+      "Mathematics & Computing."
+    ],
+    [
+      "106",
+      "Mechanical Engg."
+    ],
+    [
+      "107",
+      "Mechatronics."
+    ],
+    [
+      "108",
+      "Mechatronics & Automation Engg."
+    ],
+    [
+      "109",
+      "Medical Electronics / Engg."
+    ],
+    [
+      "110",
+      "Medical Instrumentation."
+    ],
+    [
+      "111",
+      "Metallurgical Engg."
+    ],
+    [
+      "112",
+      "Microbiology."
+    ],
+    [
+      "113",
+      "Military Engg."
+    ],
+    [
+      "114",
+      "Mineral Engg. / Mineral Dressing"
+    ],
+    [
+      "115",
+      "Mining Engg. / Technology"
+    ],
+    [
+      "116",
+      "Nano Science & Technology."
+    ],
+    [
+      "117",
+      "Nano Technology & Robotics."
+    ],
+    [
+      "118",
+      "Naval Architecture/Marine Engg."
+    ],
+    [
+      "119",
+      "Nuclear Physics."
+    ],
+    [
+      "120",
+      "Nuclear Science & Technology."
+    ],
+    [
+      "121",
+      "Oil Technology."
+    ],
+    [
+      "122",
+      "Operations Research."
+    ],
+    [
+      "123",
+      "Optics & Optoelectronics."
+    ],
+    [
+      "124",
+      "Others."
+    ],
+    [
+      "125",
+      "Paint Technology."
+    ],
+    [
+      "126",
+      "Petro-Chemical Engg."
+    ],
+    [
+      "127",
+      "Petroleum Engg./Technology"
+    ],
+    [
+      "128",
+      "Petroleum Refinery Engg."
+    ],
+    [
+      "129",
+      "Pharmaceuticals Chemistry & Technology."
+    ],
+    [
+      "130",
+      "Pharmaceutical Sciences / Pharmacy."
+    ],
+    [
+      "131",
+      "Philosophy."
+    ],
+    [
+      "132",
+      "Physics."
+    ],
+    [
+      "133",
+      "Planning (Environmental / Infrastructure / Urban & Regional / Urban Regeneration)."
+    ],
+    [
+      "134",
+      "Plastic Engg. / Technology"
+    ],
+    [
+      "135",
+      "Polymer Engg.  / Science / Technology"
+    ],
+    [
+      "136",
+      "Polymer Science & Chemical Technology."
+    ],
+    [
+      "137",
+      "Power Electronics / Power Electronics Engg."
+    ],
+    [
+      "138",
+      "Power Engg."
+    ],
+    [
+      "139",
+      "Printing & Packing Technology."
+    ],
+    [
+      "140",
+      "Production & Industrial Engg."
+    ],
+    [
+      "141",
+      "Psychology."
+    ],
+    [
+      "142",
+      "Radio Physics."
+    ],
+    [
+      "143",
+      "Radio Physics & Electronics."
+    ],
+    [
+      "144",
+      "Renewable Energy."
+    ],
+    [
+      "145",
+      "Robotics & Automation."
+    ],
+    [
+      "146",
+      "Rubber Technology."
+    ],
+    [
+      "147",
+      "Sociology."
+    ],
+    [
+      "148",
+      "Statistics."
+    ],
+    [
+      "149",
+      "Telecommunication Engg."
+    ],
+    [
+      "150",
+      "Textile Chemistry."
+    ],
+    [
+      "151",
+      "Textile Engg. / Technology"
+    ],
+    [
+      "152",
+      "Urban Transportation Planning & Management."
+    ]
+  ],
+  "degreeCompletedYearList": [
+    "2024",
+    "2023",
+    "2022",
+    "2021",
+    "2020",
+    "2019",
+    "2018",
+    "2017",
+    "2016",
+    "2015",
+    "2014",
+    "2013",
+    "2012",
+    "2011",
+    "2010",
+    "2009",
+    "2008",
+    "2007",
+    "2006",
+    "2005",
+    "2004",
+    "2003",
+    "2002",
+    "2001",
+    "2000",
+    "1999",
+    "1998",
+    "1997",
+    "1996",
+    "1995",
+    "1994",
+    "1993",
+    "1992",
+    "1991",
+    "1990",
+    "1989",
+    "1988",
+    "1987",
+    "1986",
+    "1985",
+    "1984",
+    "1983",
+    "1982",
+    "1981",
+    "1980",
+    "1979",
+    "1978",
+    "1977",
+    "1976",
+    "1975",
+    "1974",
+    "1973",
+    "1972",
+    "1971",
+    "1970",
+    "1969",
+    "1968",
+    "1967",
+    "1966",
+    "1965",
+    "1964",
+    "1963",
+    "1962",
+    "1961",
+    "1960",
+    "1959",
+    "1958",
+    "1957",
+    "1956",
+    "1955",
+    "1954",
+    "1953",
+    "1952",
+    "1951",
+    "1950",
+    "1949",
+    "1948",
+    "1947",
+    "1946",
+    "1945",
+    "1944",
+    "1943",
+    "1942",
+    "1941"
+  ],
+  "degreeWillCompleteList": {
+    "1": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "2": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "3": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "4": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "5": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "6": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "7": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "8": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "9": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "10": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "11": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "12": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "13": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "14": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "15": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "16": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "17": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "18": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "19": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "20": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "21": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "22": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "23": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "24": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "25": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "26": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "27": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ],
+    "29": [
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+    ]
+  },
+  "sourceInfoList": [
+    "GATE 2025 Poster",
+    "Internet Search",
+    "Social Media (Facebook)",
+    "Social Media (Twitter/X)",
+    "Social Media (Instagram)",
+    "Employment News",
+    "University News",
+    "Newspaper News Item",
+    "Newspaper Advertisement",
+    "Job Website",
+    "Word of Mouth",
+    "WhatsApp",
+    "Other"
+  ],
+  "isdCodes": [
+    [
+      "+93",
+      "+93 (AF)"
+    ],
+    [
+      "+358",
+      "+358 (AX, FI)"
+    ],
+    [
+      "+355",
+      "+355 (AL)"
+    ],
+    [
+      "+213",
+      "+213 (DZ)"
+    ],
+    [
+      "+1684",
+      "+1684 (AS)"
+    ],
+    [
+      "+376",
+      "+376 (AD)"
+    ],
+    [
+      "+244",
+      "+244 (AO)"
+    ],
+    [
+      "+1264",
+      "+1264 (AI)"
+    ],
+    [
+      "+672",
+      "+672 (AQ, NF)"
+    ],
+    [
+      "+1268",
+      "+1268 (AG)"
+    ],
+    [
+      "+54",
+      "+54 (AR)"
+    ],
+    [
+      "+374",
+      "+374 (AM)"
+    ],
+    [
+      "+297",
+      "+297 (AW)"
+    ],
+    [
+      "+61",
+      "+61 (AU, CX, CC)"
+    ],
+    [
+      "+43",
+      "+43 (AT)"
+    ],
+    [
+      "+994",
+      "+994 (AZ)"
+    ],
+    [
+      "+1242",
+      "+1242 (BS)"
+    ],
+    [
+      "+973",
+      "+973 (BH)"
+    ],
+    [
+      "+880",
+      "+880 (BD)"
+    ],
+    [
+      "+1246",
+      "+1246 (BB)"
+    ],
+    [
+      "+375",
+      "+375 (BY)"
+    ],
+    [
+      "+32",
+      "+32 (BE)"
+    ],
+    [
+      "+501",
+      "+501 (BZ)"
+    ],
+    [
+      "+229",
+      "+229 (BJ)"
+    ],
+    [
+      "+1441",
+      "+1441 (BM)"
+    ],
+    [
+      "+975",
+      "+975 (BT)"
+    ],
+    [
+      "+591",
+      "+591 (BO)"
+    ],
+    [
+      "+387",
+      "+387 (BA)"
+    ],
+    [
+      "+267",
+      "+267 (BW)"
+    ],
+    [
+      "+55",
+      "+55 (BR)"
+    ],
+    [
+      "+246",
+      "+246 (IO)"
+    ],
+    [
+      "+673",
+      "+673 (BN)"
+    ],
+    [
+      "+359",
+      "+359 (BG)"
+    ],
+    [
+      "+226",
+      "+226 (BF)"
+    ],
+    [
+      "+257",
+      "+257 (BI)"
+    ],
+    [
+      "+855",
+      "+855 (KH)"
+    ],
+    [
+      "+237",
+      "+237 (CM)"
+    ],
+    [
+      "+1",
+      "+1 (CA, US)"
+    ],
+    [
+      "+238",
+      "+238 (CV)"
+    ],
+    [
+      "+345",
+      "+345 (KY)"
+    ],
+    [
+      "+236",
+      "+236 (CF)"
+    ],
+    [
+      "+235",
+      "+235 (TD)"
+    ],
+    [
+      "+56",
+      "+56 (CL)"
+    ],
+    [
+      "+86",
+      "+86 (CN)"
+    ],
+    [
+      "+57",
+      "+57 (CO)"
+    ],
+    [
+      "+269",
+      "+269 (KM)"
+    ],
+    [
+      "+242",
+      "+242 (CG)"
+    ],
+    [
+      "+243",
+      "+243 (CD)"
+    ],
+    [
+      "+682",
+      "+682 (CK)"
+    ],
+    [
+      "+506",
+      "+506 (CR)"
+    ],
+    [
+      "+225",
+      "+225 (CI)"
+    ],
+    [
+      "+385",
+      "+385 (HR)"
+    ],
+    [
+      "+53",
+      "+53 (CU)"
+    ],
+    [
+      "+357",
+      "+357 (CY)"
+    ],
+    [
+      "+420",
+      "+420 (CZ)"
+    ],
+    [
+      "+45",
+      "+45 (DK)"
+    ],
+    [
+      "+253",
+      "+253 (DJ)"
+    ],
+    [
+      "+1767",
+      "+1767 (DM)"
+    ],
+    [
+      "+1849",
+      "+1849 (DO)"
+    ],
+    [
+      "+593",
+      "+593 (EC)"
+    ],
+    [
+      "+20",
+      "+20 (EG)"
+    ],
+    [
+      "+503",
+      "+503 (SV)"
+    ],
+    [
+      "+240",
+      "+240 (GQ)"
+    ],
+    [
+      "+291",
+      "+291 (ER)"
+    ],
+    [
+      "+372",
+      "+372 (EE)"
+    ],
+    [
+      "+251",
+      "+251 (ET)"
+    ],
+    [
+      "+500",
+      "+500 (FK, GS)"
+    ],
+    [
+      "+298",
+      "+298 (FO)"
+    ],
+    [
+      "+679",
+      "+679 (FJ)"
+    ],
+    [
+      "+33",
+      "+33 (FR)"
+    ],
+    [
+      "+594",
+      "+594 (GF)"
+    ],
+    [
+      "+689",
+      "+689 (PF)"
+    ],
+    [
+      "+241",
+      "+241 (GA)"
+    ],
+    [
+      "+220",
+      "+220 (GM)"
+    ],
+    [
+      "+995",
+      "+995 (GE)"
+    ],
+    [
+      "+49",
+      "+49 (DE)"
+    ],
+    [
+      "+233",
+      "+233 (GH)"
+    ],
+    [
+      "+350",
+      "+350 (GI)"
+    ],
+    [
+      "+30",
+      "+30 (GR)"
+    ],
+    [
+      "+299",
+      "+299 (GL)"
+    ],
+    [
+      "+1473",
+      "+1473 (GD)"
+    ],
+    [
+      "+590",
+      "+590 (GP, BL, MF)"
+    ],
+    [
+      "+1671",
+      "+1671 (GU)"
+    ],
+    [
+      "+502",
+      "+502 (GT)"
+    ],
+    [
+      "+44",
+      "+44 (GG, IM, JE, GB)"
+    ],
+    [
+      "+224",
+      "+224 (GN)"
+    ],
+    [
+      "+245",
+      "+245 (GW)"
+    ],
+    [
+      "+592",
+      "+592 (GY)"
+    ],
+    [
+      "+509",
+      "+509 (HT)"
+    ],
+    [
+      "+379",
+      "+379 (VA)"
+    ],
+    [
+      "+504",
+      "+504 (HN)"
+    ],
+    [
+      "+852",
+      "+852 (HK)"
+    ],
+    [
+      "+36",
+      "+36 (HU)"
+    ],
+    [
+      "+354",
+      "+354 (IS)"
+    ],
+    [
+      "+62",
+      "+62 (ID)"
+    ],
+    [
+      "+98",
+      "+98 (IR)"
+    ],
+    [
+      "+964",
+      "+964 (IQ)"
+    ],
+    [
+      "+353",
+      "+353 (IE)"
+    ],
+    [
+      "+972",
+      "+972 (IL)"
+    ],
+    [
+      "+39",
+      "+39 (IT)"
+    ],
+    [
+      "+1876",
+      "+1876 (JM)"
+    ],
+    [
+      "+81",
+      "+81 (JP)"
+    ],
+    [
+      "+962",
+      "+962 (JO)"
+    ],
+    [
+      "+7",
+      "+7 (KZ, RU)"
+    ],
+    [
+      "+254",
+      "+254 (KE)"
+    ],
+    [
+      "+686",
+      "+686 (KI)"
+    ],
+    [
+      "+850",
+      "+850 (KP)"
+    ],
+    [
+      "+82",
+      "+82 (KR)"
+    ],
+    [
+      "+965",
+      "+965 (KW)"
+    ],
+    [
+      "+996",
+      "+996 (KG)"
+    ],
+    [
+      "+856",
+      "+856 (LA)"
+    ],
+    [
+      "+371",
+      "+371 (LV)"
+    ],
+    [
+      "+961",
+      "+961 (LB)"
+    ],
+    [
+      "+266",
+      "+266 (LS)"
+    ],
+    [
+      "+231",
+      "+231 (LR)"
+    ],
+    [
+      "+218",
+      "+218 (LY)"
+    ],
+    [
+      "+423",
+      "+423 (LI)"
+    ],
+    [
+      "+370",
+      "+370 (LT)"
+    ],
+    [
+      "+352",
+      "+352 (LU)"
+    ],
+    [
+      "+853",
+      "+853 (MO)"
+    ],
+    [
+      "+389",
+      "+389 (MK)"
+    ],
+    [
+      "+261",
+      "+261 (MG)"
+    ],
+    [
+      "+265",
+      "+265 (MW)"
+    ],
+    [
+      "+60",
+      "+60 (MY)"
+    ],
+    [
+      "+960",
+      "+960 (MV)"
+    ],
+    [
+      "+223",
+      "+223 (ML)"
+    ],
+    [
+      "+356",
+      "+356 (MT)"
+    ],
+    [
+      "+692",
+      "+692 (MH)"
+    ],
+    [
+      "+596",
+      "+596 (MQ)"
+    ],
+    [
+      "+222",
+      "+222 (MR)"
+    ],
+    [
+      "+230",
+      "+230 (MU)"
+    ],
+    [
+      "+262",
+      "+262 (YT, RE)"
+    ],
+    [
+      "+52",
+      "+52 (MX)"
+    ],
+    [
+      "+691",
+      "+691 (FM)"
+    ],
+    [
+      "+373",
+      "+373 (MD)"
+    ],
+    [
+      "+377",
+      "+377 (MC)"
+    ],
+    [
+      "+976",
+      "+976 (MN)"
+    ],
+    [
+      "+382",
+      "+382 (ME)"
+    ],
+    [
+      "+1664",
+      "+1664 (MS)"
+    ],
+    [
+      "+212",
+      "+212 (MA)"
+    ],
+    [
+      "+258",
+      "+258 (MZ)"
+    ],
+    [
+      "+95",
+      "+95 (MM)"
+    ],
+    [
+      "+264",
+      "+264 (NA)"
+    ],
+    [
+      "+674",
+      "+674 (NR)"
+    ],
+    [
+      "+977",
+      "+977 (NP)"
+    ],
+    [
+      "+31",
+      "+31 (NL)"
+    ],
+    [
+      "+599",
+      "+599 (AN)"
+    ],
+    [
+      "+687",
+      "+687 (NC)"
+    ],
+    [
+      "+64",
+      "+64 (NZ, PN)"
+    ],
+    [
+      "+505",
+      "+505 (NI)"
+    ],
+    [
+      "+227",
+      "+227 (NE)"
+    ],
+    [
+      "+234",
+      "+234 (NG)"
+    ],
+    [
+      "+683",
+      "+683 (NU)"
+    ],
+    [
+      "+1670",
+      "+1670 (MP)"
+    ],
+    [
+      "+47",
+      "+47 (NO, SJ)"
+    ],
+    [
+      "+968",
+      "+968 (OM)"
+    ],
+    [
+      "+92",
+      "+92 (PK)"
+    ],
+    [
+      "+680",
+      "+680 (PW)"
+    ],
+    [
+      "+970",
+      "+970 (PS)"
+    ],
+    [
+      "+507",
+      "+507 (PA)"
+    ],
+    [
+      "+675",
+      "+675 (PG)"
+    ],
+    [
+      "+595",
+      "+595 (PY)"
+    ],
+    [
+      "+51",
+      "+51 (PE)"
+    ],
+    [
+      "+63",
+      "+63 (PH)"
+    ],
+    [
+      "+48",
+      "+48 (PL)"
+    ],
+    [
+      "+351",
+      "+351 (PT)"
+    ],
+    [
+      "+1939",
+      "+1939 (PR)"
+    ],
+    [
+      "+974",
+      "+974 (QA)"
+    ],
+    [
+      "+40",
+      "+40 (RO)"
+    ],
+    [
+      "+250",
+      "+250 (RW)"
+    ],
+    [
+      "+290",
+      "+290 (SH)"
+    ],
+    [
+      "+1869",
+      "+1869 (KN)"
+    ],
+    [
+      "+1758",
+      "+1758 (LC)"
+    ],
+    [
+      "+508",
+      "+508 (PM)"
+    ],
+    [
+      "+1784",
+      "+1784 (VC)"
+    ],
+    [
+      "+685",
+      "+685 (WS)"
+    ],
+    [
+      "+378",
+      "+378 (SM)"
+    ],
+    [
+      "+239",
+      "+239 (ST)"
+    ],
+    [
+      "+966",
+      "+966 (SA)"
+    ],
+    [
+      "+221",
+      "+221 (SN)"
+    ],
+    [
+      "+381",
+      "+381 (RS)"
+    ],
+    [
+      "+248",
+      "+248 (SC)"
+    ],
+    [
+      "+232",
+      "+232 (SL)"
+    ],
+    [
+      "+65",
+      "+65 (SG)"
+    ],
+    [
+      "+421",
+      "+421 (SK)"
+    ],
+    [
+      "+386",
+      "+386 (SI)"
+    ],
+    [
+      "+677",
+      "+677 (SB)"
+    ],
+    [
+      "+252",
+      "+252 (SO)"
+    ],
+    [
+      "+27",
+      "+27 (ZA)"
+    ],
+    [
+      "+211",
+      "+211 (SS)"
+    ],
+    [
+      "+34",
+      "+34 (ES)"
+    ],
+    [
+      "+94",
+      "+94 (LK)"
+    ],
+    [
+      "+249",
+      "+249 (SD)"
+    ],
+    [
+      "+597",
+      "+597 (SR)"
+    ],
+    [
+      "+268",
+      "+268 (SZ)"
+    ],
+    [
+      "+46",
+      "+46 (SE)"
+    ],
+    [
+      "+41",
+      "+41 (CH)"
+    ],
+    [
+      "+963",
+      "+963 (SY)"
+    ],
+    [
+      "+886",
+      "+886 (TW)"
+    ],
+    [
+      "+992",
+      "+992 (TJ)"
+    ],
+    [
+      "+255",
+      "+255 (TZ)"
+    ],
+    [
+      "+66",
+      "+66 (TH)"
+    ],
+    [
+      "+670",
+      "+670 (TL)"
+    ],
+    [
+      "+228",
+      "+228 (TG)"
+    ],
+    [
+      "+690",
+      "+690 (TK)"
+    ],
+    [
+      "+676",
+      "+676 (TO)"
+    ],
+    [
+      "+1868",
+      "+1868 (TT)"
+    ],
+    [
+      "+216",
+      "+216 (TN)"
+    ],
+    [
+      "+90",
+      "+90 (TR)"
+    ],
+    [
+      "+993",
+      "+993 (TM)"
+    ],
+    [
+      "+1649",
+      "+1649 (TC)"
+    ],
+    [
+      "+688",
+      "+688 (TV)"
+    ],
+    [
+      "+256",
+      "+256 (UG)"
+    ],
+    [
+      "+380",
+      "+380 (UA)"
+    ],
+    [
+      "+971",
+      "+971 (AE)"
+    ],
+    [
+      "+598",
+      "+598 (UY)"
+    ],
+    [
+      "+998",
+      "+998 (UZ)"
+    ],
+    [
+      "+678",
+      "+678 (VU)"
+    ],
+    [
+      "+58",
+      "+58 (VE)"
+    ],
+    [
+      "+84",
+      "+84 (VN)"
+    ],
+    [
+      "+1284",
+      "+1284 (VG)"
+    ],
+    [
+      "+1340",
+      "+1340 (VI)"
+    ],
+    [
+      "+681",
+      "+681 (WF)"
+    ],
+    [
+      "+967",
+      "+967 (YE)"
+    ],
+    [
+      "+260",
+      "+260 (ZM)"
+    ],
+    [
+      "+263",
+      "+263 (ZW)"
+    ]
+  ]
+}

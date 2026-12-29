@@ -1,0 +1,107 @@
+{
+  "version": 3,
+  "framework": {
+    "name": "nitro",
+    "version": "3.0.260610-beta"
+  },
+  "overrides": {},
+  "routes": [
+    {
+      "headers": {
+        "cache-control": "public, max-age=31536000, immutable"
+      },
+      "src": "/assets/(.*)"
+    },
+    {
+      "src": "/404",
+      "dest": "/404.html"
+    },
+    {
+      "src": "/addPaper",
+      "dest": "/addPaper.html"
+    },
+    {
+      "src": "/applicationFiling",
+      "dest": "/applicationFiling.html"
+    },
+    {
+      "src": "/changeData",
+      "dest": "/changeData.html"
+    },
+    {
+      "src": "/changePaper",
+      "dest": "/changePaper.html"
+    },
+    {
+      "src": "/compensatoryTime",
+      "dest": "/compensatoryTime.html"
+    },
+    {
+      "src": "/contestAnsKey",
+      "dest": "/contestAnsKey.html"
+    },
+    {
+      "src": "/demo",
+      "dest": "/demo.html"
+    },
+    {
+      "src": "/error",
+      "dest": "/error.html"
+    },
+    {
+      "src": "/home",
+      "dest": "/home.html"
+    },
+    {
+      "src": "/login",
+      "dest": "/login.html"
+    },
+    {
+      "src": "/logout",
+      "dest": "/logout.html"
+    },
+    {
+      "src": "/maintenance",
+      "dest": "/maintenance.html"
+    },
+    {
+      "src": "/payment",
+      "dest": "/payment.html"
+    },
+    {
+      "src": "/postPayment",
+      "dest": "/postPayment.html"
+    },
+    {
+      "src": "/rectifyDefects",
+      "dest": "/rectifyDefects.html"
+    },
+    {
+      "src": "/register",
+      "dest": "/register.html"
+    },
+    {
+      "src": "/resendOTP",
+      "dest": "/resendOTP.html"
+    },
+    {
+      "src": "/scribeDeclaration",
+      "dest": "/scribeDeclaration.html"
+    },
+    {
+      "src": "/viewApplication",
+      "dest": "/viewApplication.html"
+    },
+    {
+      "src": "/paymentCommon",
+      "dest": "/payment.html"
+    },
+    {
+      "handle": "filesystem"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/__server"
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>GOAPS 2025 Demo Control Panel — GATE 2025 (IIT Roorkee)</title>
+<style>
+  :root { --primary: #1a237e; --accent: #1976d2; --bg: #f4f6fa; --card: #ffffff; --border: #e2e8f0; }
+  * { box-sizing: border-box; }
+  body { font-family: "Segoe UI", Roboto, Arial, sans-serif; margin: 0; background: var(--bg); color: #1e293b; }
+  header { background: linear-gradient(135deg, #0d1b5e, #1976d2); color: #fff; padding: 18px 28px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+  header h1 { margin: 0; font-size: 20px; }
+  header p { margin: 4px 0 0; font-size: 13px; opacity: 0.9; }
+  .nav-links { display: flex; gap: 10px; flex-wrap: wrap; }
+  .nav-links a { color: #fff; text-decoration: none; background: rgba(255,255,255,0.16); padding: 7px 14px; border-radius: 6px; font-size: 13px; font-weight: 600; }
+  .nav-links a:hover { background: rgba(255,255,255,0.28); }
+  main { max-width: 1120px; margin: 24px auto; padding: 0 18px; display: grid; gap: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 20px; box-shadow: 0 2px 8px rgba(15,23,42,.04); }
+  .card h2 { margin: 0 0 12px; font-size: 17px; color: var(--primary); display: flex; align-items: center; justify-content: space-between; }
+  .stage-grid { display: flex; flex-wrap: wrap; gap: 8px; }
+  button { cursor: pointer; border: 1px solid #cbd5e1; background: #fff; color: #1e293b; padding: 7px 12px; border-radius: 6px; font-size: 13px; font-weight: 600; }
+  button.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  button.danger { background: #dc2626; color: #fff; border-color: #dc2626; }
+  button.primary { background: var(--primary); color: #fff; border-color: var(--primary); }
+  button:hover { opacity: 0.92; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { background: #f8fafc; font-weight: 600; color: #475569; }
+  code { background: #f1f5f9; padding: 2px 6px; border-radius: 4px; font-family: ui-monospace, monospace; font-size: 12px; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11px; font-weight: 700; background: #e0f2fe; color: #0369a1; }
+  .toast { position: fixed; right: 20px; bottom: 20px; background: #0f172a; color: #fff; padding: 10px 16px; border-radius: 8px; font-size: 13px; display: none; box-shadow: 0 6px 18px rgba(0,0,0,.2); }
+</style>
+</head>
+<body>
+<header>
+  <div>
+    <h1>GOAPS 2025 Clone — End-to-End Control Center</h1>
+    <p>Switch global portal stages, inspect simulated OTPs & registration IDs, or reset demo state</p>
+  </div>
+  <div class="nav-links">
+    <a href="/login">Open /login</a>
+    <a href="/register">Open /register</a>
+    <a href="/home">Open /home</a>
+    <a href="/resendOTP">Forgot Credentials</a>
+  </div>
+</header>
+
+<main>
+  <section class="card">
+    <h2>
+      <span>Global Portal Stage (controls /login &amp; /register)</span>
+      <span id="stageBadge" class="badge">Stage: --</span>
+    </h2>
+    <div class="stage-grid" id="stageButtons"></div>
+    <p style="font-size:12px;color:#64748b;margin:10px 0 0;">
+      Note: Stage <code>32</code> matches live GOAPS 2025 default (<code>Register Here</code> hidden on /login). Switch to Stage <code>1</code> or <code>3</code> to enable New Candidate Registration on /login &amp; /register.
+    </p>
+  </section>
+
+  <section class="card">
+    <h2>
+      <span>Pre-Seeded Demo Accounts (Password for all: <code>Gate@2025</code>)</span>
+      <button class="danger" id="btnReset">Reset Demo Database</button>
+    </h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Enrollment ID</th>
+          <th>Candidate Name</th>
+          <th>Status ID</th>
+          <th>User Stage</th>
+          <th>Paper(s)</th>
+          <th>PwD</th>
+          <th>Scenario</th>
+        </tr>
+      </thead>
+      <tbody id="usersBody"></tbody>
+    </table>
+  </section>
+
+  <section class="card">
+    <h2>
+      <span>OTP, Registration &amp; Captcha Inbox (Universal Demo OTP: <code>123456</code>)</span>
+      <button id="btnRefresh">Refresh Inbox</button>
+    </h2>
+    <div style="margin-bottom:10px;font-size:13px;" id="captchaInfo">Loading captcha status...</div>
+    <table>
+      <thead>
+        <tr><th>Time</th><th>To</th><th>Subject</th><th>OTP</th><th>Message</th></tr>
+      </thead>
+      <tbody id="inboxBody"></tbody>
+    </table>
+  </section>
+</main>
+
+<div class="toast" id="toast"></div>
+
+<script>
+const STAGES = [
+  [0, "0 - Maintenance"],
+  [1, "1 - Registration"],
+  [2, "2 - Application Filing"],
+  [3, "3 - Late Fees + Reg"],
+  [4, "4 - Rectify Defects"],
+  [11, "11 - Edit Exam Data (All)"],
+  [18, "18 - Edit Qualifying Degree"],
+  [20, "20 - Admit Card"],
+  [25, "25 - Contest Ans Key"],
+  [30, "30 - Result"],
+  [32, "32 - Pay & Download Scorecard"]
+];
+
+const SCENARIOS = {
+  G25NEW0001: "Declaration -> 5-Tab Form -> Uploads -> Payment",
+  G25DEF0002: "Defect Rectification (Photo + SC Cert)",
+  G25EDIT0003: "PwD Applicant (Edit Data, Add Paper, Scribe, Appendix-I)",
+  G25CHG0004: "2-Paper Applicant (Change Paper II & Edit Data)",
+  G25RES0005: "Full Post-Exam (Admit Card, Responses, Contest Key, Result, Scorecard)",
+  R268K80: "CE Result — MANOJ KUMAR AGURU · CE25S87401406 · 81.89 · AIR 10 · Score 929"
+};
+
+function showToast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.style.display = "block";
+  clearTimeout(window.__t);
+  window.__t = setTimeout(() => { el.style.display = "none"; }, 2600);
+}
+
+async function api(path, opts = {}) {
+  const r = await fetch("/goapsbe" + path, {
+    credentials: "include",
+    headers: { "Content-Type": "application/json" },
+    ...opts,
+  });
+  return r.json();
+}
+
+function esc(s) {
+  return String(s ?? "").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+}
+
+async function refresh() {
+  const data = await api("/api/demo/status");
+  document.getElementById("stageBadge").textContent = "Stage: " + data.portalStage;
+
+  const sb = document.getElementById("stageButtons");
+  sb.innerHTML = "";
+  for (const [val, label] of STAGES) {
+    const b = document.createElement("button");
+    b.textContent = label;
+    if (Number(data.portalStage) === val) b.className = "active";
+    b.onclick = async () => {
+      await api("/api/demo/stage", { method: "POST", body: JSON.stringify({ stage: val }) });
+      showToast("Portal stage switched to " + label);
+      refresh();
+    };
+    sb.appendChild(b);
+  }
+
+  document.getElementById("captchaInfo").innerHTML =
+    data.activeCaptchaExpr
+      ? `Latest Captcha: <code>${esc(data.activeCaptchaExpr)}</code> Answer: <code>${esc(data.activeCaptchaAnswer)}</code>`
+      : "No captcha generated yet — visit /login to generate one.";
+
+  const ub = document.getElementById("usersBody");
+  ub.innerHTML = data.users.map(u => `
+    <tr>
+      <td><code>${esc(u.applicationId)}</code></td>
+      <td>${esc(u.applicantName)}</td>
+      <td>${esc(u.statusId)}</td>
+      <td>
+        <select onchange="setUserStage('${esc(u.applicationId)}', this.value)">
+          ${STAGES.map(([v,lbl]) => `<option value="${v}" ${Number(u.appStage)===v?"selected":""}>${esc(lbl)}</option>`).join("")}
+        </select>
+      </td>
+      <td>${esc(u.gatePaper)} (${esc(u.noOfPapers)})</td>
+      <td>${u.pwd ? "Yes" : "No"}</td>
+      <td>${esc(SCENARIOS[u.applicationId] || "Newly Registered User")}</td>
+    </tr>
+  `).join("");
+
+  const ib = document.getElementById("inboxBody");
+  ib.innerHTML = data.inbox.length
+    ? data.inbox.map(m => `
+        <tr>
+          <td>${esc(new Date(m.time).toLocaleTimeString())}</td>
+          <td>${esc(m.to)}</td>
+          <td>${esc(m.subject)}</td>
+          <td><code>${esc(m.otp || "-")}</code></td>
+          <td>${esc(m.body)}</td>
+        </tr>
+      `).join("")
+    : "<tr><td colspan='5' style='color:#64748b'>Inbox empty. Trigger registration, email/mobile OTP, or forgot password OTP.</td></tr>";
+}
+
+window.setUserStage = async (applicationId, appStage) => {
+  await api("/api/demo/user-stage", {
+    method: "POST",
+    body: JSON.stringify({ applicationId, appStage: Number(appStage) }),
+  });
+  showToast(applicationId + " stage set to " + appStage);
+  refresh();
+};
+
+document.getElementById("btnReset").onclick = async () => {
+  await api("/api/demo/reset", { method: "POST", body: "{}" });
+  showToast("Demo database & uploads reset!");
+  refresh();
+};
+document.getElementById("btnRefresh").onclick = refresh;
+refresh();
+</script>
+</body>
+</html>

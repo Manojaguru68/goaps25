@@ -1,0 +1,1 @@
+import{t as e}from"./index-9ZyBkyHM.js";var t=e();function n(){return(0,t.jsx)(`main`,{className:`p-8`,children:(0,t.jsx)(`p`,{children:`GOAPS 2025`})})}export{n as component};

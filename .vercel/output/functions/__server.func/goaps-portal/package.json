@@ -1,0 +1,13 @@
+{
+  "name": "goaps2025-clone",
+  "version": "1.0.0",
+  "description": "Pixel-perfect GATE 2025 GOAPS full-stack clone with zero-dependency Node.js backend implementing all 106 API endpoints.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
