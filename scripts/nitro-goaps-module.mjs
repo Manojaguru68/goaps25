@@ -24,6 +24,8 @@ export default function goapsNitroModule(nitro) {
     if (existsSync(candidate)) cpSync(candidate, join(publicDir, "candidate"), { recursive: true });
     const docs = join(root, "docs");
     if (existsSync(docs)) cpSync(docs, join(publicDir, "docs"), { recursive: true });
+    const dataDocs = join(root, "data", "docs");
+    if (existsSync(dataDocs)) cpSync(dataDocs, join(publicDir, "docs"), { recursive: true });
 
     const htmlNames = readdirSync(root).filter((name) => name.endsWith(".html"));
     for (const name of htmlNames) cpSync(join(root, name), join(publicDir, name));
