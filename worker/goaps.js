@@ -1,8 +1,7 @@
 import { Readable, Writable } from "node:stream";
-import { createRequire } from "node:module";
+import goaps from "../goaps-portal/server.js";
 
-const require = createRequire(import.meta.url);
-const { handleIncoming } = require("../goaps-portal/server.js");
+const { handleIncoming } = goaps;
 
 const FILES = {
   response: {
