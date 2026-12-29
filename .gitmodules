@@ -1,0 +1,3 @@
+[submodule "goaps-portal"]
+	path = goaps-portal
+	url = https://github.com/Manojaguru68/goaps2025-portal.git
