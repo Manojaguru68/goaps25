@@ -1,12 +1,8 @@
 "use strict";
 
 const crypto = require("crypto");
-const path = require("path");
-const fs = require("fs");
 
-const master = JSON.parse(
-  fs.readFileSync(path.join(__dirname, "..", "data", "master.json"), "utf8")
-);
+const master = require("../data/master.json");
 
 function lookupLabel(list, code, fallback = "") {
   if (!code || code === "-1" || code === "false" || !Array.isArray(list)) {
@@ -452,13 +448,17 @@ function createInitialDB() {
   });
 
   // 6. Screenshot-matched GATE 2025 CE candidate (manojaguru68@gmail.com / Manoj@123)
-  users.R268K80 = defaultBaseApplication({
-    applicationId: "R268K80",
+  users.R154E46 = defaultBaseApplication({
+    applicationId: "R154E46",
     password: "Manoj@123",
     firstName: "MANOJ",
     middleName: "KUMAR",
     lastName: "AGURU",
     applicantName: "MANOJ KUMAR AGURU",
+    parentName: "MOHAN RAO",
+    dobDay: "05",
+    dobMonth: "06",
+    dobYear: "1997",
     email: "manojaguru68@gmail.com",
     mobileNo: "9810000006",
     gender: "Male",
@@ -493,7 +493,7 @@ function createInitialDB() {
         gatePaper: "CE",
         questionPaper: true,
         answerKey: true,
-        responseUrl: "/goapsbe/api/auth/file/dlCert?type=response&regId=CE25S87401406",
+        responseUrl: "/docs/CE25S87401406-response.pdf",
         tableFormat:
           "<tr><td>CE25S87401406</td><td>1</td><td>MCQ</td><td>GA</td><td>B</td><td>B</td><td>1</td><td>1.00</td><td>Correct</td></tr>" +
           "<tr><td>CE25S87401406</td><td>14</td><td>MCQ</td><td>CE</td><td>A</td><td>A</td><td>2</td><td>2.00</td><td>Correct</td></tr>" +
@@ -504,12 +504,12 @@ function createInitialDB() {
     results: [
       {
         paperCode: "CE",
-        paperName: "Civil Engineering",
+        paperName: "Civil Engineering (CE)",
         registrationId: "CE25S87401406",
         applicantName: "MANOJ KUMAR AGURU",
         gender: "Male",
-        parentName: "Rajesh Sharma",
-        dob: "15-08-2002",
+        parentName: "MOHAN RAO",
+        dob: "1997-06-05",
         displayMarks: "81.89",
         air: "10",
         qualMarksGeneral: "29.2",
