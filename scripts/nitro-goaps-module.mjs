@@ -27,6 +27,9 @@ export default function goapsNitroModule(nitro) {
     const dataDocs = join(root, "data", "docs");
     if (existsSync(dataDocs)) cpSync(dataDocs, join(publicDir, "docs"), { recursive: true });
 
+    const fonts = join(built.options.rootDir, "fonts");
+    if (existsSync(fonts)) cpSync(fonts, join(publicDir, "fonts"), { recursive: true });
+
     const htmlNames = readdirSync(root).filter((name) => name.endsWith(".html"));
     for (const name of htmlNames) cpSync(join(root, name), join(publicDir, name));
 

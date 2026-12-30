@@ -3,6 +3,24 @@ import goaps from "../goaps-portal/server.js";
 
 const { handleIncoming } = goaps;
 
+const FONT_LINK = '<link rel="stylesheet" href="/fonts/portal.css"/>';
+
+async function withPortalFonts(response) {
+  const type = response.headers.get("content-type") || "";
+  if (!response.ok || !type.includes("text/html")) return response;
+  const html = await response.text();
+  const headers = new Headers(response.headers);
+  headers.delete("content-length");
+  headers.delete("content-encoding");
+  if (html.includes("/fonts/portal.css") || !html.includes("<head>")) {
+    return new Response(html, { status: response.status, headers });
+  }
+  return new Response(html.replace("<head>", `<head>${FONT_LINK}`), {
+    status: response.status,
+    headers,
+  });
+}
+
 const FILES = {
   response: {
     path: "/docs/CE25S87401406-response.pdf",
@@ -153,6 +171,6 @@ export default {
         request.method === "GET" || request.method === "HEAD" ? Buffer.alloc(0) : Buffer.from(await request.arrayBuffer());
       return nodeResponse(request, body);
     }
-    return env.ASSETS.fetch(request);
+    return withPortalFonts(await env.ASSETS.fetch(request));
   },
 };
