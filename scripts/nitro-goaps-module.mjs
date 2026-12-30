@@ -30,8 +30,15 @@ export default function goapsNitroModule(nitro) {
     const fonts = join(built.options.rootDir, "fonts");
     if (existsSync(fonts)) cpSync(fonts, join(publicDir, "fonts"), { recursive: true });
 
+    const FONT_LINK = '<link rel="stylesheet" href="/fonts/portal.css?v=2"/>';
     const htmlNames = readdirSync(root).filter((name) => name.endsWith(".html"));
-    for (const name of htmlNames) cpSync(join(root, name), join(publicDir, name));
+    for (const name of htmlNames) {
+      let html = readFileSync(join(root, name), "utf8");
+      if (!html.includes("/fonts/portal.css") && html.includes("<head>")) {
+        html = html.replace("<head>", `<head>${FONT_LINK}`);
+      }
+      writeFileSync(join(publicDir, name), html);
+    }
 
     const configPath = join(built.options.output.dir, "config.json");
     if (!existsSync(configPath)) return;
