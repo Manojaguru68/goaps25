@@ -3,7 +3,7 @@ import goaps from "../goaps-portal/server.js";
 
 const { handleIncoming } = goaps;
 
-const FONT_LINK = '<link rel="stylesheet" href="/fonts/portal.css?v=2"/>';
+const FONT_LINK = '<link rel="stylesheet" href="/fonts/portal.css?v=3"/>';
 
 async function withPortalFonts(response) {
   const type = response.headers.get("content-type") || "";
